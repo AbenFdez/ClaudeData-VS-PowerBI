@@ -173,6 +173,20 @@ Los datos están preparados para que Claude encuentre algo interesante:
 
 Si vuelves a ejecutar `01_crear_demo.sql`, los datos se generan de nuevo y las cifras cambian, pero la historia se mantiene.
 
+## 📚 Aprende más en Microsoft Learn
+
+Si quieres comparar con el mismo análisis en Power BI y Fabric:
+
+| Tema | Recurso |
+| --- | --- |
+| Snowflake | [Conectar Power BI a Snowflake](https://learn.microsoft.com/power-query/connectors/snowflake?wt.mc_id=studentamb_637257) |
+| Snowflake | [Mirroring de Snowflake en Microsoft Fabric](https://learn.microsoft.com/fabric/mirroring/snowflake?wt.mc_id=studentamb_637257) |
+| Power BI | [Ruta: introducción al análisis de datos de Microsoft](https://learn.microsoft.com/training/paths/get-started-power-bi?wt.mc_id=studentamb_637257) |
+| Power BI | [Ruta: modelar datos con Power BI](https://learn.microsoft.com/training/paths/model-power-bi?wt.mc_id=studentamb_637257) |
+| DAX | [Ruta: usar DAX en modelos semánticos](https://learn.microsoft.com/training/paths/dax-power-bi?wt.mc_id=studentamb_637257) |
+
+<sub>Enlaces compartidos como Microsoft Learn Student Ambassador.</sub>
+
 ## Licencia
 
 [MIT](LICENSE)
