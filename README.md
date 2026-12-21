@@ -2,9 +2,18 @@
   <img src="assets/logo-conservas-ardora.jpg" alt="Logo de Conservas Ardora, A Illa de Arousa" width="320">
 </p>
 
-# Demo de Claude Data con Snowflake · Conservas Ardora
+# Claude Data vs Power BI · Conservas Ardora
 
-Material para enseñar **Claude Data** sobre una base de datos de ejemplo en **Snowflake**. Incluye scripts SQL que generan los datos, el modelo de datos, el guion de la demo y las consultas para certificar.
+El mismo panel de ventas construido con **Claude Data** y con **Power BI**, a partir de los mismos datos, para comparar las dos herramientas. Los datos se generan en **Snowflake** y también están exportados a CSV en este repositorio.
+
+| Quieres… | Abre |
+| --- | --- |
+| Leer la comparación | [`docs/articulo-claude-data-vs-power-bi.md`](docs/articulo-claude-data-vs-power-bi.md) |
+| Construir el panel en Power BI | [`docs/guia-power-bi.md`](docs/guia-power-bi.md) |
+| Hacer la demo de Claude Data | [`docs/guion-demo.md`](docs/guion-demo.md) |
+| Usar los datos sin Snowflake | [`data/`](data) |
+
+El repositorio incluye también los scripts SQL que generan los datos, el modelo de datos y las consultas para certificar.
 
 La empresa de los datos es **Conservas Ardora, S.L.**, una conservera ficticia fundada en 1945 en **A Illa de Arousa (Pontevedra)**, en plena ría de Arousa, que vende conservas de marisco y pescado de las Rías Baixas a tiendas gourmet, hostelería, distribuidores y cadenas de supermercados de España y del extranjero.
 
@@ -46,12 +55,22 @@ Documentación oficial:
 │   ├── plan-b-exportar.png            # Plan B: exportar las ventas desde Snowsight
 │   └── plan-b-exportar-clientes.png   # Plan B: exportar los clientes desde Snowsight
 ├── sql/
+│   ├── 00_limite_gasto.sql            # Límite de gasto: resource monitor de 5 créditos al mes
 │   ├── 01_crear_demo.sql              # Crea warehouse, base de datos, tablas, vista y rol de lectura
 │   ├── 02_consultas_certificadas.sql  # Consultas para certificar en Claude Data
 │   ├── 03_conectar_claude.sql         # Servidor MCP y acceso OAuth para Claude
 │   ├── 04_exportar_plan_b.sql         # Plan B: exportar los datos a CSV
-│   └── 99_limpieza.sql                # Borra todo lo creado
+│   ├── 05_preparar_carga_csv.sql      # Tercera prueba: tablas vacías para cargar los CSV
+│   ├── 06_comprobar_carga.sql         # Comprueba la carga (54.939 pedidos, 1.525 clientes)
+│   ├── 07_consulta_panel_regiones.sql # La consulta del panel de Claude Data sobre Snowflake
+│   ├── 08_usuario_powerbi.sql         # Usuario de servicio con par de claves para Power BI
+│   ├── 99_limpieza.sql                # Borra todo lo creado
+│   └── postgres/                      # Segunda prueba: los mismos datos en PostgreSQL (Supabase)
+├── scripts/
+│   └── agregar_ventas.py              # Resume las ventas para los filtros del panel de Claude Data
 └── docs/
+    ├── articulo-claude-data-vs-power-bi.md  # Artículo: la comparación completa
+    ├── guia-power-bi.md               # El mismo panel, paso a paso en Power BI
     ├── modelo-de-datos.md             # Tablas, columnas y relaciones
     └── guion-demo.md                  # Paso a paso de la demo, con los prompts
 ```
@@ -68,7 +87,7 @@ Documentación oficial:
 
    ![Resultado de la consulta 8.4 en Snowflake](assets/snowflake-resultado.png)
 
-   Sumar todos los pedidos da una cifra ≈ 8 % más alta que sumar solo los completados: es el motivo para certificar la consulta de ingresos.
+   Sumar todos los pedidos da una cifra ≈ 8 % más alta que sumar solo los completados (en la ejecución del 7 de diciembre: 9.786.495 € frente a 9.040.177 €). Es el motivo para certificar la consulta de ingresos.
 
 > Ejecuta el script con **Run All** (flecha junto al botón ▶). El botón ▶ solo ejecuta la consulta donde está el cursor.
 
@@ -135,9 +154,17 @@ Si tu cuenta de Snowflake es de prueba, Claude no puede consultarla en directo. 
 
 3. En un chat de Claude, adjunta `ventas_detalle.csv` y `clientes.csv` y haz la pregunta de la demo.
 
-> **¿Sin Snowflake?** En la carpeta [`data/`](data) están los dos CSV ya exportados (54.325 pedidos de enero de 2025 al 24 de noviembre de 2026 y 1.525 clientes). Con ellos puedes repetir la demo directamente en Claude.
+> **¿Sin Snowflake?** En la carpeta [`data/`](data) están los dos CSV ya exportados (54.939 pedidos del 1 de enero de 2025 al 6 de diciembre de 2026 y 1.525 clientes, exportados el 7 de diciembre de 2026). Con ellos puedes repetir la demo directamente en Claude.
 
 El panel muestra los datos de los archivos, no una consulta en vivo: si vuelves a generar los datos en Snowflake, exporta de nuevo.
+
+**Filtros del panel.** Para filtrar por segmento y canal de venta, Claude adjunta al panel un resumen de las ventas de los dos últimos trimestres, agrupado por día, región, categoría, segmento, canal y estado, sin nombres de clientes. Ese resumen lo genera [`scripts/agregar_ventas.py`](scripts/agregar_ventas.py), que escribió Claude durante la demo. Para regenerarlo con un CSV nuevo hace falta Python con pandas:
+
+```bash
+python scripts/agregar_ventas.py data/ventas_detalle.csv ventas_trimestres.json
+```
+
+Con los CSV de `data/` salen 10.997 filas (unos 3 MB). Después se sube el JSON al panel, o se le pasa el CSV nuevo a Claude para que lo haga.
 
 ### 3. Haz la demo
 
@@ -163,12 +190,12 @@ Los datos están preparados para que Claude encuentre algo interesante:
 
 | Hallazgo | Cómo aparece |
 | --- | --- |
-| Casi todos los mercados crecen en el trimestre en curso | En los datos de `data/`: +32,8 % en total frente al mismo periodo del trimestre anterior |
-| **Sur es la única región que cae** | −1,5 % en los datos de `data/`: la cadena *Supermercados Hispalis* (Sevilla), su mayor cliente, dejó de comprar el 7 de septiembre (161.377 € en el periodo anterior, 0 € ahora) |
-| **Internacional es la que más crece** | +57,1 % en los datos de `data/`, empujado por importadores (canal *Distribuidor*: de 44.671 € a 350.142 €) de Portugal, Francia, Reino Unido y México |
-| Pico de **altas por el canal Feria** este mes | Ideal para la pregunta «¿cómo se comparan las altas de este mes por canal con las del mes pasado?» |
+| Todas las regiones crecen en el trimestre en curso | En los datos de `data/`: +50,2 % en total del 1 de octubre al 6 de diciembre, frente al 1 de julio–6 de septiembre. Diciembre es temporada alta por la Navidad |
+| **Sur es la región que menos crece** | +26,5 % en los datos de `data/`: la cadena *Supermercados Hispalis* (Sevilla), su mayor cliente, dejó de comprar el 8 de septiembre (251.524 € en el periodo anterior, 0 € ahora). Según las fechas en que se generen los datos, Sur puede llegar a caer |
+| **Internacional es la que más crece** | +118,7 % en los datos de `data/`, empujado por importadores (canal *Distribuidor*: de 48.820 € a 458.805 €) de Portugal, Francia, Reino Unido y México |
+| Pico de **altas por el canal Feria** en el último mes | En los datos de `data/`: 26 altas por Feria del 1 al 6 de diciembre, frente a 0 en los mismos días de noviembre |
 | Campaña de Navidad | Los lotes y estuches de regalo suben en noviembre y diciembre |
-| ~8 % de pedidos devueltos o cancelados | Si se suma el importe sin filtrar `ESTADO = 'Completado'`, los ingresos salen inflados. Es el motivo para certificar consultas |
+| ~8 % de pedidos devueltos o cancelados (7,6 % del importe en el trimestre en curso) | Si se suma el importe sin filtrar `ESTADO = 'Completado'`, los ingresos salen inflados. Es el motivo para certificar consultas |
 | Galicia es el mercado principal | ≈ 30 % de las ventas |
 
 Si vuelves a ejecutar `01_crear_demo.sql`, los datos se generan de nuevo y las cifras cambian, pero la historia se mantiene.

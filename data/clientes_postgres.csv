@@ -1,0 +1,1526 @@
+cliente_id,nombre_cliente,region,ciudad,pais,segmento,canal_alta,fecha_alta
+1,Supermercados Hispalis,Sur,Sevilla,España,Gran cuenta,Comercial directo,2022-01-01
+2,Alimentación Atlántico,Galicia,Ourense,España,Distribuidor,Comercial directo,2022-09-18
+3,Marisquería Atlántico,Galicia,Ourense,España,Hostelería,Web,2026-07-14
+4,Vinoteca Atlántico,Norte,Oviedo,España,Tienda gourmet,Web,2026-07-01
+5,Gastrobar Atlántico,Este,Girona,España,Hostelería,Web,2026-09-28
+6,Hotel Atlántico,Galicia,Ourense,España,Hostelería,Comercial directo,2022-12-24
+7,Mercado Atlántico,Galicia,A Coruña,España,Tienda gourmet,Web,2025-09-23
+8,Bar Atlántico,Este,Valencia,España,Hostelería,Comercial directo,2025-07-22
+9,Bodega Atlántico,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2025-03-18
+10,Delicatessen Arousa,Galicia,Ourense,España,Tienda gourmet,Web,2022-12-17
+11,Hipermercados Arousa,Centro,Madrid,España,Gran cuenta,Web,2023-02-04
+12,Mesón Arousa,Galicia,Lugo,España,Hostelería,Feria,2024-03-05
+13,Despensa Arousa,Sur,Málaga,España,Tienda gourmet,Web,2026-07-11
+14,Mercados Arousa,Centro,Madrid,España,Gran cuenta,Feria,2022-01-06
+15,Autoservicios Arousa,Centro,Madrid,España,Gran cuenta,Feria,2024-11-26
+16,Hotel Arousa,Galicia,Santiago de Compostela,España,Hostelería,Web,2022-11-23
+17,Mercado Arousa,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Feria,2022-02-14
+18,Ultramar Arousa,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2023-05-05
+19,Asador Arousa,Galicia,Vigo,España,Hostelería,Feria,2023-10-02
+20,Delicatessen Rías Baixas,Centro,Salamanca,España,Tienda gourmet,Web,2024-06-21
+21,Ultramarinos Rías Baixas,Centro,Cáceres,España,Tienda gourmet,Comercial directo,2026-02-09
+22,Mesón Rías Baixas,Este,Palma,España,Hostelería,Comercial directo,2023-10-16
+23,Despensa Rías Baixas,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2023-03-14
+24,Pulpería Rías Baixas,Galicia,Ourense,España,Hostelería,Comercial directo,2026-04-08
+25,Tienda Gourmet Rías Baixas,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2025-12-17
+26,Charcutería Rías Baixas,Norte,Pamplona,España,Tienda gourmet,Feria,2026-02-09
+27,Casa de Comidas Rías Baixas,Centro,Valladolid,España,Hostelería,Distribuidor,2022-02-15
+28,Bar Rías Baixas,Galicia,Ourense,España,Hostelería,Feria,2024-08-30
+29,Provisiones Rías Baixas,Este,Palma,España,Distribuidor,Feria,2024-01-01
+30,Delicatessen O Grove,Este,Valencia,España,Tienda gourmet,Comercial directo,2026-10-13
+31,Ultramarinos O Grove,Sur,Murcia,España,Tienda gourmet,Comercial directo,2026-08-14
+32,Alimentación O Grove,Norte,Gijón,España,Distribuidor,Web,2022-11-14
+33,Despensa O Grove,Centro,Madrid,España,Tienda gourmet,Distribuidor,2022-12-11
+34,Pulpería O Grove,Este,Palma,España,Hostelería,Web,2024-02-09
+35,Tienda Gourmet O Grove,Internacional,Burdeos,Francia,Tienda gourmet,Web,2025-12-02
+36,Charcutería O Grove,Galicia,Pontevedra,España,Tienda gourmet,Feria,2024-01-08
+37,Mercado O Grove,Centro,Valladolid,España,Tienda gourmet,Web,2022-07-20
+38,Bar O Grove,Sur,Las Palmas de Gran Canaria,España,Hostelería,Feria,2023-03-15
+39,Asador O Grove,Galicia,A Coruña,España,Hostelería,Distribuidor,2023-03-07
+40,Delicatessen Cambados,Centro,Toledo,España,Tienda gourmet,Feria,2026-03-16
+41,Taberna Cambados,Este,Barcelona,España,Hostelería,Comercial directo,2026-10-19
+42,Colmado Cambados,Este,Zaragoza,España,Tienda gourmet,Comercial directo,2022-01-02
+43,Cash Cambados,Galicia,Ourense,España,Distribuidor,Distribuidor,2025-09-11
+44,Vinoteca Cambados,Centro,Segovia,España,Tienda gourmet,Comercial directo,2026-02-17
+45,Gastrobar Cambados,Galicia,Santiago de Compostela,España,Hostelería,Web,2026-10-28
+46,Hotel Cambados,Internacional,Londres,Reino Unido,Hostelería,Distribuidor,2025-04-26
+47,Casa de Comidas Cambados,Centro,Salamanca,España,Hostelería,Distribuidor,2024-03-24
+48,Ultramar Cambados,Sur,Sevilla,España,Tienda gourmet,Feria,2024-08-26
+49,Asador Cambados,Sur,Málaga,España,Hostelería,Web,2024-04-02
+50,Restaurante Fisterra,Galicia,Ourense,España,Hostelería,Web,2026-10-26
+51,Ultramarinos Fisterra,Norte,Pamplona,España,Tienda gourmet,Feria,2025-08-17
+52,Grupo Fisterra,Centro,Toledo,España,Gran cuenta,Web,2023-09-29
+53,Marisquería Fisterra,Centro,Cáceres,España,Hostelería,Distribuidor,2026-12-02
+54,Suministros Hosteleros Fisterra,Centro,Valladolid,España,Distribuidor,Feria,2023-11-05
+55,Tienda Gourmet Fisterra,Galicia,A Coruña,España,Tienda gourmet,Web,2026-02-25
+56,Logística Alimentaria Fisterra,Centro,Segovia,España,Distribuidor,Comercial directo,2024-08-01
+57,Mercado Fisterra,Centro,Salamanca,España,Tienda gourmet,Feria,2022-10-06
+58,Economatos Fisterra,Centro,Toledo,España,Gran cuenta,Web,2026-04-01
+59,Bodega Fisterra,Sur,Granada,España,Tienda gourmet,Comercial directo,2026-02-17
+60,Restaurante Costa da Morte,Este,Zaragoza,España,Hostelería,Web,2024-08-21
+61,Hipermercados Costa da Morte,Norte,Santander,España,Gran cuenta,Web,2023-03-12
+62,Colmado Costa da Morte,Internacional,Londres,Reino Unido,Tienda gourmet,Distribuidor,2026-05-26
+63,Marisquería Costa da Morte,Este,Palma,España,Hostelería,Distribuidor,2024-05-08
+64,Suministros Hosteleros Costa da Morte,Norte,Gijón,España,Distribuidor,Comercial directo,2024-03-23
+65,Gastrobar Costa da Morte,Norte,Bilbao,España,Hostelería,Web,2024-11-28
+66,Charcutería Costa da Morte,Este,Palma,España,Tienda gourmet,Comercial directo,2026-04-19
+67,Casa de Comidas Costa da Morte,Galicia,Pontevedra,España,Hostelería,Distribuidor,2022-12-10
+68,Bar Costa da Morte,Norte,Santander,España,Hostelería,Web,2024-12-25
+69,Bodega Costa da Morte,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2026-06-07
+70,Restaurante Miño,Centro,Madrid,España,Hostelería,Feria,2022-11-17
+71,Comercial Miño,Este,Alicante,España,Distribuidor,Web,2024-01-17
+72,Mesón Miño,Centro,Madrid,España,Hostelería,Comercial directo,2022-08-03
+73,Despensa Miño,Este,Palma,España,Tienda gourmet,Web,2024-05-26
+74,Pulpería Miño,Este,Zaragoza,España,Hostelería,Web,2026-01-12
+75,Almacenes Miño,Galicia,Ourense,España,Distribuidor,Comercial directo,2026-03-02
+76,Hotel Miño,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2022-04-07
+77,Mercado Miño,Centro,Madrid,España,Tienda gourmet,Web,2026-01-26
+78,Bar Miño,Galicia,Santiago de Compostela,España,Hostelería,Web,2025-12-19
+79,Provisiones Miño,Galicia,Ourense,España,Distribuidor,Web,2025-09-14
+80,Distribuciones Sil,Internacional,Burdeos,Francia,Distribuidor,Web,2025-11-03
+81,Taberna Sil,Sur,Cádiz,España,Hostelería,Feria,2024-06-08
+82,Mesón Sil,Centro,Valladolid,España,Hostelería,Web,2025-06-22
+83,Cash Sil,Sur,Las Palmas de Gran Canaria,España,Distribuidor,Comercial directo,2024-04-18
+84,Suministros Hosteleros Sil,Centro,Valladolid,España,Distribuidor,Distribuidor,2023-08-27
+85,Gastrobar Sil,Sur,Granada,España,Hostelería,Web,2023-03-17
+86,Charcutería Sil,Galicia,Pontevedra,España,Tienda gourmet,Distribuidor,2024-05-12
+87,Casa de Comidas Sil,Centro,Salamanca,España,Hostelería,Web,2026-11-08
+88,Bar Sil,Sur,Granada,España,Hostelería,Feria,2022-10-30
+89,Provisiones Sil,Este,Barcelona,España,Distribuidor,Distribuidor,2023-08-02
+90,Restaurante Ulla,Galicia,Pontevedra,España,Hostelería,Comercial directo,2025-10-17
+91,Ultramarinos Ulla,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Comercial directo,2026-04-26
+92,Colmado Ulla,Este,Barcelona,España,Tienda gourmet,Web,2024-07-31
+93,Marisquería Ulla,Internacional,Ciudad de México,México,Hostelería,Web,2022-05-21
+94,Suministros Hosteleros Ulla,Sur,Las Palmas de Gran Canaria,España,Distribuidor,Feria,2026-10-09
+95,Gastrobar Ulla,Galicia,Ourense,España,Hostelería,Web,2023-03-18
+96,Logística Alimentaria Ulla,Internacional,Oporto,Portugal,Distribuidor,Web,2023-05-16
+97,Mercado Ulla,Sur,Cádiz,España,Tienda gourmet,Comercial directo,2023-04-16
+98,Bar Ulla,Sur,Granada,España,Hostelería,Web,2022-01-08
+99,Asador Ulla,Sur,Murcia,España,Hostelería,Web,2023-08-16
+100,Delicatessen Barbanza,Centro,Salamanca,España,Tienda gourmet,Feria,2025-04-21
+101,Ultramarinos Barbanza,Galicia,A Coruña,España,Tienda gourmet,Web,2026-01-02
+102,Mesón Barbanza,Norte,Oviedo,España,Hostelería,Comercial directo,2022-10-22
+103,Marisquería Barbanza,Galicia,Vigo,España,Hostelería,Comercial directo,2026-02-15
+104,Suministros Hosteleros Barbanza,Centro,Toledo,España,Distribuidor,Web,2026-09-16
+105,Tienda Gourmet Barbanza,Centro,Valladolid,España,Tienda gourmet,Web,2024-12-04
+106,Logística Alimentaria Barbanza,Galicia,Pontevedra,España,Distribuidor,Comercial directo,2023-06-13
+107,Casa de Comidas Barbanza,Centro,Valladolid,España,Hostelería,Web,2022-01-19
+108,Gourmet Selección Barbanza,Galicia,Ourense,España,Distribuidor,Web,2022-11-08
+109,Bodega Barbanza,Internacional,Ciudad de México,México,Tienda gourmet,Comercial directo,2025-03-23
+110,Distribuciones Cíes,Galicia,Ourense,España,Distribuidor,Distribuidor,2024-05-21
+111,Ultramarinos Cíes,Este,Alicante,España,Tienda gourmet,Comercial directo,2023-04-15
+112,Alimentación Cíes,Centro,Salamanca,España,Distribuidor,Web,2024-05-02
+113,Marisquería Cíes,Este,Palma,España,Hostelería,Distribuidor,2024-12-01
+114,Suministros Hosteleros Cíes,Centro,Cáceres,España,Distribuidor,Distribuidor,2023-11-01
+115,Tienda Gourmet Cíes,Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2022-09-22
+116,Hotel Cíes,Galicia,Pontevedra,España,Hostelería,Web,2025-07-18
+117,Mercado Cíes,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2026-06-15
+118,Ultramar Cíes,Este,Girona,España,Tienda gourmet,Comercial directo,2025-09-13
+119,Asador Cíes,Centro,Valladolid,España,Hostelería,Comercial directo,2026-05-03
+120,Delicatessen Ons,Centro,Madrid,España,Tienda gourmet,Distribuidor,2024-08-05
+121,Taberna Ons,Centro,Toledo,España,Hostelería,Comercial directo,2026-07-25
+122,Grupo Ons,Galicia,Lugo,España,Gran cuenta,Feria,2022-03-17
+123,Cadena Ons,Centro,Madrid,España,Gran cuenta,Web,2023-07-27
+124,Pulpería Ons,Centro,Cáceres,España,Hostelería,Feria,2024-10-14
+125,Tienda Gourmet Ons,Centro,Valladolid,España,Tienda gourmet,Web,2026-07-13
+126,Logística Alimentaria Ons,Galicia,Lugo,España,Distribuidor,Web,2022-11-29
+127,Hipercentro Ons,Galicia,Pontevedra,España,Gran cuenta,Web,2026-12-03
+128,Bar Ons,Centro,Valladolid,España,Hostelería,Web,2026-01-17
+129,Cooperativa Ons,Galicia,Ourense,España,Gran cuenta,Comercial directo,2024-05-01
+130,Delicatessen Sálvora,Centro,Salamanca,España,Tienda gourmet,Web,2026-06-18
+131,Hipermercados Sálvora,Galicia,Vigo,España,Gran cuenta,Comercial directo,2026-01-31
+132,Mesón Sálvora,Sur,Sevilla,España,Hostelería,Web,2024-07-16
+133,Marisquería Sálvora,Internacional,Lisboa,Portugal,Hostelería,Web,2024-09-23
+134,Pulpería Sálvora,Galicia,Vigo,España,Hostelería,Web,2026-04-17
+135,Tienda Gourmet Sálvora,Galicia,Pontevedra,España,Tienda gourmet,Web,2022-09-20
+136,Charcutería Sálvora,Centro,Toledo,España,Tienda gourmet,Web,2024-06-15
+137,Mercado Sálvora,Norte,Bilbao,España,Tienda gourmet,Web,2024-12-04
+138,Ultramar Sálvora,Norte,Santander,España,Tienda gourmet,Web,2025-08-13
+139,Provisiones Sálvora,Internacional,Burdeos,Francia,Distribuidor,Distribuidor,2023-05-11
+140,Delicatessen Ortigueira,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2022-08-11
+141,Ultramarinos Ortigueira,Internacional,París,Francia,Tienda gourmet,Comercial directo,2025-02-03
+142,Colmado Ortigueira,Galicia,Pontevedra,España,Tienda gourmet,Web,2026-02-02
+143,Despensa Ortigueira,Centro,Madrid,España,Tienda gourmet,Web,2026-06-29
+144,Pulpería Ortigueira,Centro,Segovia,España,Hostelería,Web,2026-07-25
+145,Tienda Gourmet Ortigueira,Internacional,Ciudad de México,México,Tienda gourmet,Feria,2024-08-30
+146,Hotel Ortigueira,Internacional,Oporto,Portugal,Hostelería,Feria,2024-07-29
+147,Importaciones Ortigueira,Norte,Bilbao,España,Distribuidor,Feria,2024-05-02
+148,Bar Ortigueira,Norte,Oviedo,España,Hostelería,Web,2026-08-15
+149,Bodega Ortigueira,Centro,Salamanca,España,Tienda gourmet,Web,2024-11-20
+150,Distribuciones As Mariñas,Centro,Toledo,España,Distribuidor,Comercial directo,2025-12-21
+151,Ultramarinos As Mariñas,Galicia,A Coruña,España,Tienda gourmet,Web,2025-08-27
+152,Colmado As Mariñas,Centro,Salamanca,España,Tienda gourmet,Comercial directo,2024-11-17
+153,Marisquería As Mariñas,Norte,Gijón,España,Hostelería,Distribuidor,2023-03-17
+154,Vinoteca As Mariñas,Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2023-03-20
+155,Tienda Gourmet As Mariñas,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2024-01-04
+156,Logística Alimentaria As Mariñas,Este,Zaragoza,España,Distribuidor,Distribuidor,2023-04-17
+157,Casa de Comidas As Mariñas,Este,Barcelona,España,Hostelería,Comercial directo,2022-03-21
+158,Ultramar As Mariñas,Centro,Cáceres,España,Tienda gourmet,Distribuidor,2026-04-02
+159,Asador As Mariñas,Galicia,Pontevedra,España,Hostelería,Comercial directo,2023-03-01
+160,Delicatessen Bergantiños,Norte,Gijón,España,Tienda gourmet,Comercial directo,2026-04-05
+161,Comercial Bergantiños,Norte,Gijón,España,Distribuidor,Comercial directo,2024-09-05
+162,Colmado Bergantiños,Este,Alicante,España,Tienda gourmet,Distribuidor,2022-07-21
+163,Marisquería Bergantiños,Galicia,Lugo,España,Hostelería,Comercial directo,2023-08-06
+164,Suministros Hosteleros Bergantiños,Norte,Bilbao,España,Distribuidor,Web,2022-09-20
+165,Tienda Gourmet Bergantiños,Centro,Madrid,España,Tienda gourmet,Comercial directo,2023-10-04
+166,Logística Alimentaria Bergantiños,Galicia,Pontevedra,España,Distribuidor,Web,2022-11-14
+167,Casa de Comidas Bergantiños,Centro,Madrid,España,Hostelería,Feria,2025-02-15
+168,Bar Bergantiños,Este,Alicante,España,Hostelería,Distribuidor,2023-07-21
+169,Bodega Bergantiños,Norte,Bilbao,España,Tienda gourmet,Web,2026-06-16
+170,Delicatessen O Morrazo,Galicia,A Coruña,España,Tienda gourmet,Web,2023-07-12
+171,Ultramarinos O Morrazo,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2023-06-05
+172,Mesón O Morrazo,Este,Alicante,España,Hostelería,Distribuidor,2026-05-20
+173,Despensa O Morrazo,Galicia,Ourense,España,Tienda gourmet,Feria,2025-05-21
+174,Vinoteca O Morrazo,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2024-07-30
+175,Tienda Gourmet O Morrazo,Centro,Valladolid,España,Tienda gourmet,Web,2024-12-28
+176,Charcutería O Morrazo,Este,Valencia,España,Tienda gourmet,Feria,2023-09-17
+177,Mercado O Morrazo,Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2026-10-22
+178,Ultramar O Morrazo,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2024-08-25
+179,Asador O Morrazo,Sur,Murcia,España,Hostelería,Comercial directo,2024-01-29
+180,Restaurante Lérez,Este,Barcelona,España,Hostelería,Feria,2026-10-26
+181,Ultramarinos Lérez,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2022-03-22
+182,Mesón Lérez,Norte,Gijón,España,Hostelería,Distribuidor,2026-01-05
+183,Cadena Lérez,Centro,Toledo,España,Gran cuenta,Distribuidor,2022-01-30
+184,Pulpería Lérez,Este,Valencia,España,Hostelería,Feria,2024-06-15
+185,Tienda Gourmet Lérez,Este,Alicante,España,Tienda gourmet,Comercial directo,2025-03-24
+186,Hotel Lérez,Este,Girona,España,Hostelería,Comercial directo,2026-08-08
+187,Mercado Lérez,Galicia,Pontevedra,España,Tienda gourmet,Web,2026-07-31
+188,Ultramar Lérez,Norte,San Sebastián,España,Tienda gourmet,Distribuidor,2025-09-15
+189,Provisiones Lérez,Internacional,Burdeos,Francia,Distribuidor,Distribuidor,2023-09-17
+190,Supermercados Tambre,Sur,Murcia,España,Gran cuenta,Web,2026-04-10
+191,Comercial Tambre,Internacional,Burdeos,Francia,Distribuidor,Web,2024-06-29
+192,Mesón Tambre,Internacional,París,Francia,Hostelería,Distribuidor,2026-10-21
+193,Marisquería Tambre,Galicia,Pontevedra,España,Hostelería,Web,2025-03-09
+194,Suministros Hosteleros Tambre,Centro,Cáceres,España,Distribuidor,Feria,2025-08-02
+195,Tienda Gourmet Tambre,Galicia,Lugo,España,Tienda gourmet,Web,2025-12-19
+196,Charcutería Tambre,Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2025-05-23
+197,Mercado Tambre,Galicia,Lugo,España,Tienda gourmet,Web,2022-04-06
+198,Gourmet Selección Tambre,Centro,Madrid,España,Distribuidor,Web,2022-12-28
+199,Bodega Tambre,Galicia,A Coruña,España,Tienda gourmet,Web,2024-01-10
+200,Delicatessen Cantábrico,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2023-07-22
+201,Taberna Cantábrico,Internacional,Lisboa,Portugal,Hostelería,Web,2024-07-14
+202,Mesón Cantábrico,Centro,Madrid,España,Hostelería,Distribuidor,2022-05-04
+203,Marisquería Cantábrico,Internacional,Londres,Reino Unido,Hostelería,Comercial directo,2022-08-07
+204,Vinoteca Cantábrico,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2024-11-25
+205,Tienda Gourmet Cantábrico,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2026-04-20
+206,Hotel Cantábrico,Este,Palma,España,Hostelería,Web,2023-05-27
+207,Mercado Cantábrico,Este,Palma,España,Tienda gourmet,Comercial directo,2026-05-03
+208,Ultramar Cantábrico,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2024-04-30
+209,Bodega Cantábrico,Internacional,Ciudad de México,México,Tienda gourmet,Web,2024-04-02
+210,Distribuciones Mediterráneo,Galicia,Lugo,España,Distribuidor,Feria,2022-06-01
+211,Ultramarinos Mediterráneo,Internacional,Oporto,Portugal,Tienda gourmet,Distribuidor,2025-09-08
+212,Mesón Mediterráneo,Centro,Valladolid,España,Hostelería,Feria,2025-02-21
+213,Despensa Mediterráneo,Norte,Oviedo,España,Tienda gourmet,Web,2024-09-18
+214,Suministros Hosteleros Mediterráneo,Galicia,A Coruña,España,Distribuidor,Comercial directo,2023-12-27
+215,Tienda Gourmet Mediterráneo,Centro,Segovia,España,Tienda gourmet,Distribuidor,2024-09-11
+216,Hotel Mediterráneo,Galicia,A Coruña,España,Hostelería,Feria,2022-12-31
+217,Casa de Comidas Mediterráneo,Sur,Sevilla,España,Hostelería,Feria,2024-12-13
+218,Gourmet Selección Mediterráneo,Este,Palma,España,Distribuidor,Distribuidor,2025-02-03
+219,Bodega Mediterráneo,Norte,Pamplona,España,Tienda gourmet,Web,2026-03-03
+220,Delicatessen Retiro,Centro,Toledo,España,Tienda gourmet,Comercial directo,2023-04-19
+221,Hipermercados Retiro,Galicia,Santiago de Compostela,España,Gran cuenta,Web,2023-12-25
+222,Colmado Retiro,Internacional,Oporto,Portugal,Tienda gourmet,Web,2026-06-28
+223,Despensa Retiro,Este,Valencia,España,Tienda gourmet,Distribuidor,2023-10-07
+224,Pulpería Retiro,Sur,Granada,España,Hostelería,Comercial directo,2023-02-14
+225,Tienda Gourmet Retiro,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2022-02-16
+226,Charcutería Retiro,Este,Barcelona,España,Tienda gourmet,Web,2023-03-04
+227,Mercado Retiro,Sur,Cádiz,España,Tienda gourmet,Comercial directo,2024-03-29
+228,Ultramar Retiro,Centro,Madrid,España,Tienda gourmet,Feria,2022-07-10
+229,Provisiones Retiro,Centro,Segovia,España,Distribuidor,Web,2026-11-30
+230,Distribuciones Castellana,Este,Barcelona,España,Distribuidor,Comercial directo,2025-04-11
+231,Taberna Castellana,Galicia,Ourense,España,Hostelería,Comercial directo,2026-05-11
+232,Colmado Castellana,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2026-04-07
+233,Marisquería Castellana,Centro,Cáceres,España,Hostelería,Comercial directo,2025-02-12
+234,Suministros Hosteleros Castellana,Centro,Salamanca,España,Distribuidor,Web,2023-02-05
+235,Tienda Gourmet Castellana,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2022-04-02
+236,Hotel Castellana,Este,Barcelona,España,Hostelería,Comercial directo,2024-12-05
+237,Importaciones Castellana,Internacional,Ciudad de México,México,Distribuidor,Distribuidor,2025-06-08
+238,Gourmet Selección Castellana,Internacional,Oporto,Portugal,Distribuidor,Feria,2023-06-19
+239,Bodega Castellana,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2022-10-06
+240,Delicatessen Triana,Centro,Segovia,España,Tienda gourmet,Feria,2024-09-15
+241,Ultramarinos Triana,Centro,Segovia,España,Tienda gourmet,Comercial directo,2026-02-05
+242,Mesón Triana,Sur,Málaga,España,Hostelería,Distribuidor,2026-11-01
+243,Cash Triana,Centro,Cáceres,España,Distribuidor,Feria,2026-04-20
+244,Suministros Hosteleros Triana,Galicia,Vigo,España,Distribuidor,Feria,2025-05-12
+245,Almacenes Triana,Galicia,Ourense,España,Distribuidor,Feria,2023-04-09
+246,Hotel Triana,Galicia,Vigo,España,Hostelería,Web,2025-04-04
+247,Mercado Triana,Centro,Segovia,España,Tienda gourmet,Feria,2025-06-10
+248,Ultramar Triana,Centro,Cáceres,España,Tienda gourmet,Distribuidor,2025-11-22
+249,Asador Triana,Sur,Murcia,España,Hostelería,Comercial directo,2023-01-29
+250,Restaurante Albaicín,Este,Valencia,España,Hostelería,Web,2026-10-14
+251,Ultramarinos Albaicín,Galicia,Lugo,España,Tienda gourmet,Feria,2023-10-01
+252,Colmado Albaicín,Centro,Salamanca,España,Tienda gourmet,Feria,2022-04-04
+253,Cash Albaicín,Internacional,Lisboa,Portugal,Distribuidor,Feria,2023-12-31
+254,Pulpería Albaicín,Norte,Pamplona,España,Hostelería,Web,2025-06-21
+255,Almacenes Albaicín,Este,Palma,España,Distribuidor,Feria,2025-11-25
+256,Hotel Albaicín,Centro,Segovia,España,Hostelería,Distribuidor,2022-10-30
+257,Hipercentro Albaicín,Norte,Pamplona,España,Gran cuenta,Web,2026-11-12
+258,Bar Albaicín,Centro,Madrid,España,Hostelería,Web,2026-09-09
+259,Bodega Albaicín,Este,Palma,España,Tienda gourmet,Comercial directo,2025-02-04
+260,Delicatessen Ebro,Sur,Málaga,España,Tienda gourmet,Web,2025-09-11
+261,Ultramarinos Ebro,Sur,Sevilla,España,Tienda gourmet,Web,2025-02-02
+262,Grupo Ebro,Galicia,Ourense,España,Gran cuenta,Web,2022-10-03
+263,Marisquería Ebro,Centro,Segovia,España,Hostelería,Web,2024-02-18
+264,Vinoteca Ebro,Galicia,Vigo,España,Tienda gourmet,Distribuidor,2023-12-21
+265,Almacenes Ebro,Sur,Cádiz,España,Distribuidor,Feria,2024-07-22
+266,Logística Alimentaria Ebro,Centro,Cáceres,España,Distribuidor,Feria,2024-01-08
+267,Mercado Ebro,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2022-01-21
+268,Gourmet Selección Ebro,Centro,Madrid,España,Distribuidor,Web,2025-12-14
+269,Asador Ebro,Galicia,A Coruña,España,Hostelería,Comercial directo,2023-01-29
+270,Delicatessen Duero,Centro,Madrid,España,Tienda gourmet,Web,2023-06-17
+271,Comercial Duero,Centro,Toledo,España,Distribuidor,Distribuidor,2022-06-24
+272,Alimentación Duero,Internacional,Lisboa,Portugal,Distribuidor,Feria,2022-09-06
+273,Cash Duero,Este,Zaragoza,España,Distribuidor,Feria,2026-11-15
+274,Pulpería Duero,Este,Barcelona,España,Hostelería,Comercial directo,2023-06-16
+275,Tienda Gourmet Duero,Centro,Cáceres,España,Tienda gourmet,Feria,2024-03-01
+276,Charcutería Duero,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2022-05-08
+277,Importaciones Duero,Galicia,Ourense,España,Distribuidor,Comercial directo,2026-06-27
+278,Ultramar Duero,Sur,Murcia,España,Tienda gourmet,Web,2023-08-27
+279,Asador Duero,Internacional,Ciudad de México,México,Hostelería,Distribuidor,2023-08-30
+280,Delicatessen Tajo,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2022-10-17
+281,Taberna Tajo,Galicia,Ourense,España,Hostelería,Web,2025-03-20
+282,Mesón Tajo,Galicia,Vigo,España,Hostelería,Web,2025-07-30
+283,Cash Tajo,Galicia,Ourense,España,Distribuidor,Distribuidor,2026-10-27
+284,Vinoteca Tajo,Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2023-08-22
+285,Autoservicios Tajo,Galicia,Santiago de Compostela,España,Gran cuenta,Feria,2024-02-12
+286,Logística Alimentaria Tajo,Galicia,A Coruña,España,Distribuidor,Web,2022-12-26
+287,Importaciones Tajo,Norte,Pamplona,España,Distribuidor,Comercial directo,2022-11-18
+288,Ultramar Tajo,Internacional,París,Francia,Tienda gourmet,Distribuidor,2022-09-19
+289,Bodega Tajo,Centro,Salamanca,España,Tienda gourmet,Comercial directo,2026-01-19
+290,Restaurante Guadalquivir,Este,Barcelona,España,Hostelería,Web,2025-09-26
+291,Taberna Guadalquivir,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2026-06-05
+292,Colmado Guadalquivir,Sur,Sevilla,España,Tienda gourmet,Distribuidor,2022-05-27
+293,Despensa Guadalquivir,Galicia,Ourense,España,Tienda gourmet,Web,2022-01-05
+294,Mercados Guadalquivir,Este,Zaragoza,España,Gran cuenta,Distribuidor,2024-09-19
+295,Tienda Gourmet Guadalquivir,Centro,Segovia,España,Tienda gourmet,Web,2025-04-02
+296,Charcutería Guadalquivir,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2026-06-29
+297,Mercado Guadalquivir,Internacional,París,Francia,Tienda gourmet,Web,2025-02-05
+298,Gourmet Selección Guadalquivir,Galicia,Ourense,España,Distribuidor,Web,2023-11-08
+299,Asador Guadalquivir,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2024-04-18
+300,Restaurante Montjuïc,Norte,Oviedo,España,Hostelería,Comercial directo,2025-06-03
+301,Comercial Montjuïc,Galicia,Lugo,España,Distribuidor,Distribuidor,2026-05-16
+302,Alimentación Montjuïc,Centro,Toledo,España,Distribuidor,Comercial directo,2023-03-26
+303,Cash Montjuïc,Internacional,Lisboa,Portugal,Distribuidor,Web,2023-01-28
+304,Vinoteca Montjuïc,Este,Zaragoza,España,Tienda gourmet,Web,2025-09-16
+305,Gastrobar Montjuïc,Este,Palma,España,Hostelería,Comercial directo,2023-05-23
+306,Hotel Montjuïc,Galicia,Lugo,España,Hostelería,Web,2024-01-13
+307,Casa de Comidas Montjuïc,Internacional,Burdeos,Francia,Hostelería,Feria,2022-09-15
+308,Ultramar Montjuïc,Galicia,Lugo,España,Tienda gourmet,Web,2022-01-30
+309,Asador Montjuïc,Centro,Segovia,España,Hostelería,Web,2024-12-09
+310,Distribuciones Turia,Galicia,Pontevedra,España,Distribuidor,Web,2023-12-22
+311,Ultramarinos Turia,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2026-09-19
+312,Colmado Turia,Centro,Valladolid,España,Tienda gourmet,Feria,2026-04-22
+313,Despensa Turia,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Web,2026-05-02
+314,Vinoteca Turia,Norte,Oviedo,España,Tienda gourmet,Feria,2025-04-24
+315,Tienda Gourmet Turia,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2026-03-18
+316,Charcutería Turia,Internacional,Burdeos,Francia,Tienda gourmet,Distribuidor,2023-11-15
+317,Mercado Turia,Este,Barcelona,España,Tienda gourmet,Comercial directo,2026-06-21
+318,Gourmet Selección Turia,Centro,Madrid,España,Distribuidor,Comercial directo,2023-06-12
+319,Provisiones Turia,Norte,Santander,España,Distribuidor,Web,2024-03-01
+320,Delicatessen Alhambra,Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2023-05-19
+321,Ultramarinos Alhambra,Este,Alicante,España,Tienda gourmet,Feria,2023-06-14
+322,Alimentación Alhambra,Galicia,Lugo,España,Distribuidor,Distribuidor,2025-10-26
+323,Despensa Alhambra,Galicia,Vigo,España,Tienda gourmet,Distribuidor,2026-08-30
+324,Vinoteca Alhambra,Este,Alicante,España,Tienda gourmet,Distribuidor,2026-10-26
+325,Gastrobar Alhambra,Centro,Madrid,España,Hostelería,Distribuidor,2023-04-13
+326,Logística Alimentaria Alhambra,Centro,Segovia,España,Distribuidor,Distribuidor,2023-03-07
+327,Importaciones Alhambra,Norte,Oviedo,España,Distribuidor,Comercial directo,2026-05-03
+328,Ultramar Alhambra,Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2026-01-08
+329,Provisiones Alhambra,Centro,Valladolid,España,Distribuidor,Web,2025-07-09
+330,Restaurante Giralda,Centro,Toledo,España,Hostelería,Distribuidor,2025-04-04
+331,Taberna Giralda,Este,Palma,España,Hostelería,Comercial directo,2023-11-08
+332,Mesón Giralda,Internacional,París,Francia,Hostelería,Feria,2024-04-03
+333,Marisquería Giralda,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2023-11-07
+334,Suministros Hosteleros Giralda,Centro,Madrid,España,Distribuidor,Web,2024-11-07
+335,Tienda Gourmet Giralda,Norte,Gijón,España,Tienda gourmet,Distribuidor,2022-04-11
+336,Logística Alimentaria Giralda,Este,Valencia,España,Distribuidor,Comercial directo,2022-10-28
+337,Hipercentro Giralda,Galicia,Lugo,España,Gran cuenta,Web,2022-01-09
+338,Ultramar Giralda,Este,Zaragoza,España,Tienda gourmet,Distribuidor,2025-03-10
+339,Asador Giralda,Centro,Valladolid,España,Hostelería,Distribuidor,2022-12-24
+340,Restaurante Sierra,Centro,Segovia,España,Hostelería,Comercial directo,2024-04-11
+341,Taberna Sierra,Este,Girona,España,Hostelería,Distribuidor,2025-04-01
+342,Mesón Sierra,Galicia,A Coruña,España,Hostelería,Web,2025-11-29
+343,Marisquería Sierra,Centro,Segovia,España,Hostelería,Feria,2024-04-04
+344,Vinoteca Sierra,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2024-03-04
+345,Gastrobar Sierra,Este,Alicante,España,Hostelería,Comercial directo,2026-10-19
+346,Charcutería Sierra,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2023-10-16
+347,Casa de Comidas Sierra,Centro,Madrid,España,Hostelería,Distribuidor,2026-06-01
+348,Economatos Sierra,Internacional,Ciudad de México,México,Gran cuenta,Web,2026-06-20
+349,Asador Sierra,Centro,Salamanca,España,Hostelería,Distribuidor,2025-08-23
+350,Delicatessen Vega,Sur,Cádiz,España,Tienda gourmet,Web,2024-03-30
+351,Taberna Vega,Centro,Salamanca,España,Hostelería,Distribuidor,2026-07-01
+352,Colmado Vega,Centro,Segovia,España,Tienda gourmet,Web,2024-03-28
+353,Marisquería Vega,Norte,Pamplona,España,Hostelería,Web,2025-10-05
+354,Pulpería Vega,Norte,Oviedo,España,Hostelería,Distribuidor,2025-03-20
+355,Tienda Gourmet Vega,Internacional,París,Francia,Tienda gourmet,Feria,2022-11-15
+356,Hotel Vega,Este,Girona,España,Hostelería,Web,2026-08-12
+357,Mercado Vega,Internacional,Ciudad de México,México,Tienda gourmet,Web,2025-05-14
+358,Bar Vega,Centro,Salamanca,España,Hostelería,Distribuidor,2022-07-11
+359,Asador Vega,Centro,Toledo,España,Hostelería,Feria,2025-05-01
+360,Restaurante Ribera,Galicia,Vigo,España,Hostelería,Comercial directo,2024-07-10
+361,Ultramarinos Ribera,Centro,Toledo,España,Tienda gourmet,Web,2025-09-01
+362,Mesón Ribera,Internacional,Oporto,Portugal,Hostelería,Distribuidor,2026-07-21
+363,Despensa Ribera,Este,Alicante,España,Tienda gourmet,Web,2025-01-18
+364,Suministros Hosteleros Ribera,Este,Barcelona,España,Distribuidor,Distribuidor,2022-03-05
+365,Almacenes Ribera,Centro,Cáceres,España,Distribuidor,Web,2023-07-02
+366,Charcutería Ribera,Internacional,Oporto,Portugal,Tienda gourmet,Distribuidor,2022-04-13
+367,Mercado Ribera,Norte,Oviedo,España,Tienda gourmet,Web,2026-01-02
+368,Bar Ribera,Centro,Segovia,España,Hostelería,Comercial directo,2023-03-29
+369,Asador Ribera,Este,Zaragoza,España,Hostelería,Web,2026-05-27
+370,Restaurante Prado,Centro,Segovia,España,Hostelería,Comercial directo,2025-07-10
+371,Taberna Prado,Sur,Sevilla,España,Hostelería,Web,2023-08-21
+372,Alimentación Prado,Norte,Oviedo,España,Distribuidor,Web,2024-01-24
+373,Marisquería Prado,Galicia,Santiago de Compostela,España,Hostelería,Web,2025-07-03
+374,Pulpería Prado,Galicia,Pontevedra,España,Hostelería,Web,2026-02-28
+375,Tienda Gourmet Prado,Galicia,Lugo,España,Tienda gourmet,Feria,2022-06-12
+376,Superalimentación Prado,Internacional,Oporto,Portugal,Gran cuenta,Comercial directo,2024-08-07
+377,Casa de Comidas Prado,Internacional,Oporto,Portugal,Hostelería,Feria,2022-05-30
+378,Economatos Prado,Norte,Santander,España,Gran cuenta,Web,2023-03-04
+379,Provisiones Prado,Sur,Las Palmas de Gran Canaria,España,Distribuidor,Web,2022-10-04
+380,Restaurante Mirador,Galicia,Ourense,España,Hostelería,Web,2022-08-20
+381,Comercial Mirador,Este,Palma,España,Distribuidor,Web,2026-05-29
+382,Mesón Mirador,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2026-07-19
+383,Marisquería Mirador,Galicia,Ourense,España,Hostelería,Comercial directo,2025-02-14
+384,Pulpería Mirador,Centro,Valladolid,España,Hostelería,Web,2026-04-04
+385,Almacenes Mirador,Galicia,Pontevedra,España,Distribuidor,Distribuidor,2025-03-02
+386,Hotel Mirador,Galicia,Santiago de Compostela,España,Hostelería,Web,2023-04-22
+387,Mercado Mirador,Norte,Bilbao,España,Tienda gourmet,Web,2023-02-09
+388,Ultramar Mirador,Centro,Toledo,España,Tienda gourmet,Web,2026-07-04
+389,Asador Mirador,Norte,Santander,España,Hostelería,Web,2024-05-24
+390,Delicatessen Horizonte,Centro,Cáceres,España,Tienda gourmet,Web,2024-02-18
+391,Ultramarinos Horizonte,Galicia,Vigo,España,Tienda gourmet,Distribuidor,2026-10-10
+392,Alimentación Horizonte,Centro,Toledo,España,Distribuidor,Feria,2023-12-05
+393,Cash Horizonte,Norte,Gijón,España,Distribuidor,Comercial directo,2023-07-03
+394,Vinoteca Horizonte,Galicia,Pontevedra,España,Tienda gourmet,Web,2024-04-12
+395,Almacenes Horizonte,Centro,Segovia,España,Distribuidor,Feria,2025-10-10
+396,Hotel Horizonte,Galicia,Pontevedra,España,Hostelería,Web,2025-05-13
+397,Mercado Horizonte,Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2026-03-15
+398,Bar Horizonte,Sur,Las Palmas de Gran Canaria,España,Hostelería,Distribuidor,2022-09-12
+399,Bodega Horizonte,Este,Barcelona,España,Tienda gourmet,Comercial directo,2024-06-11
+400,Delicatessen Aurora,Norte,San Sebastián,España,Tienda gourmet,Distribuidor,2024-10-31
+401,Ultramarinos Aurora,Sur,Granada,España,Tienda gourmet,Web,2026-03-30
+402,Colmado Aurora,Este,Valencia,España,Tienda gourmet,Web,2023-09-20
+403,Cash Aurora,Centro,Salamanca,España,Distribuidor,Feria,2023-12-06
+404,Vinoteca Aurora,Centro,Cáceres,España,Tienda gourmet,Web,2025-12-27
+405,Tienda Gourmet Aurora,Este,Barcelona,España,Tienda gourmet,Comercial directo,2022-09-14
+406,Logística Alimentaria Aurora,Norte,Oviedo,España,Distribuidor,Web,2025-01-20
+407,Casa de Comidas Aurora,Este,Valencia,España,Hostelería,Comercial directo,2024-03-19
+408,Bar Aurora,Sur,Cádiz,España,Hostelería,Web,2025-07-21
+409,Asador Aurora,Norte,Oviedo,España,Hostelería,Web,2022-04-20
+410,Delicatessen Faro,Internacional,Burdeos,Francia,Tienda gourmet,Distribuidor,2026-09-24
+411,Ultramarinos Faro,Este,Barcelona,España,Tienda gourmet,Web,2026-03-31
+412,Mesón Faro,Galicia,Vigo,España,Hostelería,Comercial directo,2024-12-23
+413,Despensa Faro,Galicia,A Coruña,España,Tienda gourmet,Web,2022-07-17
+414,Pulpería Faro,Este,Alicante,España,Hostelería,Feria,2023-02-07
+415,Gastrobar Faro,Centro,Toledo,España,Hostelería,Comercial directo,2022-08-27
+416,Hotel Faro,Galicia,A Coruña,España,Hostelería,Web,2024-12-14
+417,Mercado Faro,Este,Girona,España,Tienda gourmet,Web,2022-06-11
+418,Bar Faro,Norte,Gijón,España,Hostelería,Web,2026-06-19
+419,Asador Faro,Este,Girona,España,Hostelería,Distribuidor,2022-12-05
+420,Delicatessen Puerto,Sur,Málaga,España,Tienda gourmet,Web,2024-11-02
+421,Comercial Puerto,Internacional,París,Francia,Distribuidor,Web,2022-09-21
+422,Mesón Puerto,Este,Zaragoza,España,Hostelería,Web,2023-06-20
+423,Despensa Puerto,Centro,Segovia,España,Tienda gourmet,Feria,2026-05-18
+424,Suministros Hosteleros Puerto,Galicia,Santiago de Compostela,España,Distribuidor,Comercial directo,2023-12-04
+425,Gastrobar Puerto,Galicia,Lugo,España,Hostelería,Web,2024-07-05
+426,Logística Alimentaria Puerto,Centro,Cáceres,España,Distribuidor,Distribuidor,2023-01-07
+427,Importaciones Puerto,Norte,Bilbao,España,Distribuidor,Web,2026-08-17
+428,Economatos Puerto,Este,Zaragoza,España,Gran cuenta,Comercial directo,2023-01-05
+429,Provisiones Puerto,Galicia,Vigo,España,Distribuidor,Web,2023-03-17
+430,Distribuciones Lonja,Sur,Murcia,España,Distribuidor,Feria,2023-04-22
+431,Ultramarinos Lonja,Este,Palma,España,Tienda gourmet,Feria,2024-02-22
+432,Alimentación Lonja,Centro,Cáceres,España,Distribuidor,Web,2026-09-04
+433,Despensa Lonja,Este,Alicante,España,Tienda gourmet,Feria,2024-10-14
+434,Vinoteca Lonja,Este,Girona,España,Tienda gourmet,Web,2022-05-03
+435,Tienda Gourmet Lonja,Sur,Sevilla,España,Tienda gourmet,Distribuidor,2024-05-20
+436,Charcutería Lonja,Este,Palma,España,Tienda gourmet,Comercial directo,2026-02-01
+437,Casa de Comidas Lonja,Centro,Salamanca,España,Hostelería,Web,2022-12-20
+438,Ultramar Lonja,Este,Girona,España,Tienda gourmet,Feria,2022-08-09
+439,Cooperativa Lonja,Galicia,Pontevedra,España,Gran cuenta,Comercial directo,2022-03-28
+440,Restaurante Muelle,Centro,Madrid,España,Hostelería,Web,2022-12-28
+441,Ultramarinos Muelle,Este,Palma,España,Tienda gourmet,Comercial directo,2026-03-28
+442,Grupo Muelle,Galicia,Vigo,España,Gran cuenta,Web,2023-10-16
+443,Cash Muelle,Sur,Las Palmas de Gran Canaria,España,Distribuidor,Comercial directo,2023-06-08
+444,Pulpería Muelle,Este,Zaragoza,España,Hostelería,Distribuidor,2024-05-06
+445,Tienda Gourmet Muelle,Centro,Salamanca,España,Tienda gourmet,Web,2023-04-16
+446,Hotel Muelle,Galicia,Pontevedra,España,Hostelería,Web,2023-02-23
+447,Mercado Muelle,Centro,Salamanca,España,Tienda gourmet,Web,2023-08-14
+448,Ultramar Muelle,Centro,Madrid,España,Tienda gourmet,Comercial directo,2026-07-11
+449,Asador Muelle,Galicia,Ourense,España,Hostelería,Web,2025-11-15
+450,Delicatessen Marea,Norte,Oviedo,España,Tienda gourmet,Web,2025-10-17
+451,Ultramarinos Marea,Internacional,París,Francia,Tienda gourmet,Web,2025-05-05
+452,Alimentación Marea,Norte,Santander,España,Distribuidor,Comercial directo,2024-02-11
+453,Marisquería Marea,Galicia,A Coruña,España,Hostelería,Web,2026-09-08
+454,Vinoteca Marea,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2025-09-25
+455,Tienda Gourmet Marea,Este,Zaragoza,España,Tienda gourmet,Web,2024-07-30
+456,Charcutería Marea,Centro,Salamanca,España,Tienda gourmet,Distribuidor,2023-07-21
+457,Mercado Marea,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2026-05-01
+458,Economatos Marea,Internacional,Oporto,Portugal,Gran cuenta,Comercial directo,2022-09-08
+459,Provisiones Marea,Galicia,A Coruña,España,Distribuidor,Distribuidor,2022-08-03
+460,Delicatessen Brisa,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2022-01-21
+461,Ultramarinos Brisa,Galicia,Lugo,España,Tienda gourmet,Feria,2025-04-12
+462,Mesón Brisa,Galicia,A Coruña,España,Hostelería,Web,2022-02-06
+463,Despensa Brisa,Galicia,Ourense,España,Tienda gourmet,Feria,2026-06-21
+464,Suministros Hosteleros Brisa,Centro,Valladolid,España,Distribuidor,Web,2026-07-01
+465,Gastrobar Brisa,Galicia,Vigo,España,Hostelería,Feria,2023-10-23
+466,Charcutería Brisa,Sur,Cádiz,España,Tienda gourmet,Distribuidor,2024-08-04
+467,Mercado Brisa,Sur,Málaga,España,Tienda gourmet,Distribuidor,2024-11-15
+468,Bar Brisa,Internacional,Burdeos,Francia,Hostelería,Web,2022-12-16
+469,Bodega Brisa,Centro,Madrid,España,Tienda gourmet,Web,2022-09-21
+470,Distribuciones Ancla,Centro,Salamanca,España,Distribuidor,Comercial directo,2022-04-07
+471,Taberna Ancla,Este,Barcelona,España,Hostelería,Distribuidor,2026-07-14
+472,Colmado Ancla,Este,Alicante,España,Tienda gourmet,Feria,2023-02-27
+473,Despensa Ancla,Sur,Málaga,España,Tienda gourmet,Feria,2026-01-17
+474,Vinoteca Ancla,Galicia,Pontevedra,España,Tienda gourmet,Distribuidor,2026-05-30
+475,Autoservicios Ancla,Galicia,Santiago de Compostela,España,Gran cuenta,Web,2024-09-13
+476,Charcutería Ancla,Este,Palma,España,Tienda gourmet,Feria,2022-04-13
+477,Importaciones Ancla,Galicia,Ourense,España,Distribuidor,Comercial directo,2026-09-27
+478,Bar Ancla,Internacional,Lisboa,Portugal,Hostelería,Web,2023-01-17
+479,Bodega Ancla,Sur,Sevilla,España,Tienda gourmet,Web,2026-01-04
+480,Restaurante Timón,Norte,Santander,España,Hostelería,Comercial directo,2023-12-07
+481,Taberna Timón,Galicia,Santiago de Compostela,España,Hostelería,Web,2024-12-07
+482,Alimentación Timón,Este,Barcelona,España,Distribuidor,Distribuidor,2025-11-02
+483,Marisquería Timón,Galicia,Ourense,España,Hostelería,Feria,2023-10-01
+484,Vinoteca Timón,Norte,Bilbao,España,Tienda gourmet,Comercial directo,2023-11-12
+485,Tienda Gourmet Timón,Galicia,Lugo,España,Tienda gourmet,Feria,2025-01-26
+486,Hotel Timón,Internacional,Oporto,Portugal,Hostelería,Comercial directo,2026-12-06
+487,Casa de Comidas Timón,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2025-05-25
+488,Bar Timón,Galicia,Ourense,España,Hostelería,Comercial directo,2023-08-30
+489,Bodega Timón,Centro,Madrid,España,Tienda gourmet,Comercial directo,2023-09-01
+490,Restaurante Velero,Este,Girona,España,Hostelería,Web,2026-09-06
+491,Comercial Velero,Centro,Salamanca,España,Distribuidor,Feria,2024-10-26
+492,Grupo Velero,Sur,Murcia,España,Gran cuenta,Distribuidor,2025-02-02
+493,Cash Velero,Centro,Segovia,España,Distribuidor,Web,2023-05-20
+494,Suministros Hosteleros Velero,Internacional,Oporto,Portugal,Distribuidor,Comercial directo,2025-11-03
+495,Gastrobar Velero,Este,Valencia,España,Hostelería,Comercial directo,2026-04-05
+496,Hotel Velero,Centro,Segovia,España,Hostelería,Feria,2023-01-17
+497,Mercado Velero,Galicia,Vigo,España,Tienda gourmet,Web,2026-12-02
+498,Bar Velero,Este,Valencia,España,Hostelería,Distribuidor,2023-02-20
+499,Provisiones Velero,Galicia,Ourense,España,Distribuidor,Feria,2025-06-26
+500,Supermercados Gaviota,Norte,Pamplona,España,Gran cuenta,Feria,2022-08-17
+501,Taberna Gaviota,Galicia,A Coruña,España,Hostelería,Feria,2022-04-23
+502,Alimentación Gaviota,Centro,Cáceres,España,Distribuidor,Feria,2026-09-09
+503,Despensa Gaviota,Sur,Málaga,España,Tienda gourmet,Comercial directo,2024-11-20
+504,Vinoteca Gaviota,Norte,Santander,España,Tienda gourmet,Comercial directo,2025-03-08
+505,Gastrobar Gaviota,Centro,Cáceres,España,Hostelería,Distribuidor,2024-02-18
+506,Charcutería Gaviota,Sur,Murcia,España,Tienda gourmet,Comercial directo,2024-05-22
+507,Hipercentro Gaviota,Este,Alicante,España,Gran cuenta,Web,2026-04-10
+508,Bar Gaviota,Centro,Toledo,España,Hostelería,Feria,2023-03-12
+509,Bodega Gaviota,Galicia,Lugo,España,Tienda gourmet,Web,2022-04-10
+510,Delicatessen Caracola,Centro,Valladolid,España,Tienda gourmet,Web,2024-11-18
+511,Ultramarinos Caracola,Norte,Oviedo,España,Tienda gourmet,Comercial directo,2022-02-27
+512,Colmado Caracola,Este,Alicante,España,Tienda gourmet,Web,2023-09-26
+513,Marisquería Caracola,Este,Zaragoza,España,Hostelería,Distribuidor,2024-01-02
+514,Mercados Caracola,Centro,Valladolid,España,Gran cuenta,Web,2022-08-22
+515,Gastrobar Caracola,Centro,Madrid,España,Hostelería,Distribuidor,2026-09-17
+516,Charcutería Caracola,Este,Alicante,España,Tienda gourmet,Web,2022-07-26
+517,Mercado Caracola,Centro,Toledo,España,Tienda gourmet,Web,2026-11-19
+518,Ultramar Caracola,Galicia,Santiago de Compostela,España,Tienda gourmet,Feria,2023-09-26
+519,Bodega Caracola,Este,Alicante,España,Tienda gourmet,Web,2025-11-28
+520,Restaurante Coral,Galicia,A Coruña,España,Hostelería,Comercial directo,2026-01-27
+521,Ultramarinos Coral,Centro,Cáceres,España,Tienda gourmet,Feria,2026-07-08
+522,Colmado Coral,Centro,Segovia,España,Tienda gourmet,Web,2026-02-27
+523,Cash Coral,Sur,Cádiz,España,Distribuidor,Feria,2025-01-01
+524,Pulpería Coral,Este,Zaragoza,España,Hostelería,Comercial directo,2022-01-09
+525,Gastrobar Coral,Centro,Cáceres,España,Hostelería,Feria,2026-07-16
+526,Hotel Coral,Norte,Pamplona,España,Hostelería,Comercial directo,2023-07-29
+527,Importaciones Coral,Centro,Valladolid,España,Distribuidor,Comercial directo,2026-10-20
+528,Ultramar Coral,Este,Palma,España,Tienda gourmet,Comercial directo,2026-02-03
+529,Asador Coral,Este,Alicante,España,Hostelería,Web,2026-10-21
+530,Restaurante Perla,Centro,Valladolid,España,Hostelería,Web,2026-02-13
+531,Hipermercados Perla,Centro,Valladolid,España,Gran cuenta,Comercial directo,2024-05-14
+532,Grupo Perla,Galicia,Vigo,España,Gran cuenta,Web,2026-10-15
+533,Despensa Perla,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2023-10-28
+534,Pulpería Perla,Galicia,A Coruña,España,Hostelería,Web,2022-11-04
+535,Gastrobar Perla,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2022-08-17
+536,Charcutería Perla,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2022-07-07
+537,Casa de Comidas Perla,Norte,Santander,España,Hostelería,Comercial directo,2024-05-11
+538,Economatos Perla,Centro,Segovia,España,Gran cuenta,Comercial directo,2025-07-04
+539,Bodega Perla,Centro,Cáceres,España,Tienda gourmet,Web,2024-10-07
+540,Delicatessen Alameda,Sur,Cádiz,España,Tienda gourmet,Comercial directo,2022-06-12
+541,Ultramarinos Alameda,Galicia,Lugo,España,Tienda gourmet,Feria,2026-03-29
+542,Colmado Alameda,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2025-01-08
+543,Despensa Alameda,Este,Valencia,España,Tienda gourmet,Distribuidor,2024-12-01
+544,Vinoteca Alameda,Galicia,A Coruña,España,Tienda gourmet,Feria,2022-01-10
+545,Gastrobar Alameda,Centro,Madrid,España,Hostelería,Feria,2026-10-04
+546,Hotel Alameda,Galicia,Lugo,España,Hostelería,Web,2023-11-12
+547,Importaciones Alameda,Internacional,Londres,Reino Unido,Distribuidor,Comercial directo,2022-05-03
+548,Ultramar Alameda,Centro,Madrid,España,Tienda gourmet,Comercial directo,2025-05-04
+549,Bodega Alameda,Este,Valencia,España,Tienda gourmet,Comercial directo,2023-07-16
+550,Delicatessen Plaza Mayor,Centro,Madrid,España,Tienda gourmet,Web,2024-09-28
+551,Ultramarinos Plaza Mayor,Internacional,Lisboa,Portugal,Tienda gourmet,Comercial directo,2023-10-28
+552,Grupo Plaza Mayor,Centro,Salamanca,España,Gran cuenta,Web,2024-09-25
+553,Despensa Plaza Mayor,Galicia,Vigo,España,Tienda gourmet,Feria,2024-09-13
+554,Suministros Hosteleros Plaza Mayor,Centro,Segovia,España,Distribuidor,Web,2022-02-09
+555,Gastrobar Plaza Mayor,Centro,Toledo,España,Hostelería,Web,2026-11-22
+556,Hotel Plaza Mayor,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2023-06-12
+557,Mercado Plaza Mayor,Este,Zaragoza,España,Tienda gourmet,Distribuidor,2023-03-23
+558,Gourmet Selección Plaza Mayor,Galicia,Pontevedra,España,Distribuidor,Comercial directo,2025-04-05
+559,Asador Plaza Mayor,Centro,Cáceres,España,Hostelería,Feria,2023-09-01
+560,Restaurante La Esquina,Galicia,Pontevedra,España,Hostelería,Comercial directo,2026-04-30
+561,Taberna La Esquina,Centro,Madrid,España,Hostelería,Comercial directo,2022-12-22
+562,Colmado La Esquina,Centro,Cáceres,España,Tienda gourmet,Comercial directo,2024-03-18
+563,Despensa La Esquina,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2025-08-16
+564,Vinoteca La Esquina,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2025-09-07
+565,Tienda Gourmet La Esquina,Centro,Cáceres,España,Tienda gourmet,Distribuidor,2025-07-01
+566,Hotel La Esquina,Galicia,Ourense,España,Hostelería,Feria,2024-10-19
+567,Casa de Comidas La Esquina,Sur,Sevilla,España,Hostelería,Comercial directo,2024-09-02
+568,Ultramar La Esquina,Este,Alicante,España,Tienda gourmet,Web,2022-04-28
+569,Provisiones La Esquina,Galicia,Lugo,España,Distribuidor,Comercial directo,2026-10-19
+570,Distribuciones El Rincón,Galicia,A Coruña,España,Distribuidor,Distribuidor,2025-10-31
+571,Ultramarinos El Rincón,Norte,Santander,España,Tienda gourmet,Comercial directo,2025-06-20
+572,Mesón El Rincón,Galicia,Lugo,España,Hostelería,Distribuidor,2024-02-20
+573,Cadena El Rincón,Sur,Granada,España,Gran cuenta,Feria,2026-05-16
+574,Pulpería El Rincón,Este,Palma,España,Hostelería,Comercial directo,2023-09-28
+575,Gastrobar El Rincón,Este,Palma,España,Hostelería,Feria,2024-01-09
+576,Charcutería El Rincón,Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2022-06-01
+577,Casa de Comidas El Rincón,Internacional,Ciudad de México,México,Hostelería,Web,2025-11-20
+578,Ultramar El Rincón,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2025-12-25
+579,Cooperativa El Rincón,Este,Palma,España,Gran cuenta,Web,2023-03-30
+580,Restaurante San Juan,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2022-03-19
+581,Taberna San Juan,Este,Girona,España,Hostelería,Web,2025-01-21
+582,Alimentación San Juan,Galicia,Ourense,España,Distribuidor,Distribuidor,2024-06-03
+583,Despensa San Juan,Este,Barcelona,España,Tienda gourmet,Feria,2022-04-18
+584,Vinoteca San Juan,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Comercial directo,2023-02-11
+585,Gastrobar San Juan,Norte,Bilbao,España,Hostelería,Comercial directo,2025-03-11
+586,Charcutería San Juan,Este,Palma,España,Tienda gourmet,Distribuidor,2026-07-16
+587,Mercado San Juan,Centro,Madrid,España,Tienda gourmet,Comercial directo,2024-04-20
+588,Ultramar San Juan,Este,Valencia,España,Tienda gourmet,Feria,2022-03-17
+589,Bodega San Juan,Este,Palma,España,Tienda gourmet,Distribuidor,2023-08-27
+590,Delicatessen Santiago,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2022-04-26
+591,Ultramarinos Santiago,Sur,Granada,España,Tienda gourmet,Distribuidor,2026-03-07
+592,Mesón Santiago,Galicia,Ourense,España,Hostelería,Web,2022-04-06
+593,Marisquería Santiago,Galicia,Pontevedra,España,Hostelería,Comercial directo,2022-05-22
+594,Pulpería Santiago,Este,Palma,España,Hostelería,Web,2025-07-27
+595,Tienda Gourmet Santiago,Sur,Málaga,España,Tienda gourmet,Comercial directo,2024-03-05
+596,Charcutería Santiago,Galicia,Santiago de Compostela,España,Tienda gourmet,Feria,2022-10-04
+597,Importaciones Santiago,Este,Girona,España,Distribuidor,Web,2024-09-25
+598,Bar Santiago,Norte,Oviedo,España,Hostelería,Distribuidor,2022-06-14
+599,Bodega Santiago,Galicia,Ourense,España,Tienda gourmet,Web,2026-04-26
+600,Distribuciones San Marcos,Centro,Madrid,España,Distribuidor,Distribuidor,2024-01-15
+601,Ultramarinos San Marcos,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Web,2026-05-30
+602,Alimentación San Marcos,Este,Palma,España,Distribuidor,Web,2024-11-27
+603,Despensa San Marcos,Este,Zaragoza,España,Tienda gourmet,Distribuidor,2022-12-25
+604,Vinoteca San Marcos,Internacional,París,Francia,Tienda gourmet,Web,2024-08-31
+605,Gastrobar San Marcos,Centro,Cáceres,España,Hostelería,Distribuidor,2024-01-06
+606,Logística Alimentaria San Marcos,Sur,Sevilla,España,Distribuidor,Web,2025-12-26
+607,Importaciones San Marcos,Internacional,Ciudad de México,México,Distribuidor,Comercial directo,2024-05-30
+608,Ultramar San Marcos,Centro,Salamanca,España,Tienda gourmet,Web,2024-09-03
+609,Asador San Marcos,Sur,Cádiz,España,Hostelería,Comercial directo,2022-07-22
+610,Distribuciones El Carmen,Galicia,Lugo,España,Distribuidor,Web,2025-10-19
+611,Taberna El Carmen,Este,Alicante,España,Hostelería,Feria,2023-01-10
+612,Mesón El Carmen,Galicia,Pontevedra,España,Hostelería,Feria,2022-06-21
+613,Marisquería El Carmen,Galicia,Ourense,España,Hostelería,Web,2026-11-25
+614,Vinoteca El Carmen,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2022-07-16
+615,Tienda Gourmet El Carmen,Norte,Gijón,España,Tienda gourmet,Web,2026-01-29
+616,Charcutería El Carmen,Galicia,A Coruña,España,Tienda gourmet,Web,2023-07-23
+617,Mercado El Carmen,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2026-06-19
+618,Economatos El Carmen,Este,Girona,España,Gran cuenta,Comercial directo,2025-07-09
+619,Asador El Carmen,Sur,Cádiz,España,Hostelería,Comercial directo,2022-03-05
+620,Delicatessen La Paz,Centro,Segovia,España,Tienda gourmet,Comercial directo,2026-08-17
+621,Taberna La Paz,Internacional,Oporto,Portugal,Hostelería,Distribuidor,2025-12-24
+622,Colmado La Paz,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2026-03-09
+623,Cadena La Paz,Galicia,A Coruña,España,Gran cuenta,Comercial directo,2023-06-01
+624,Vinoteca La Paz,Galicia,A Coruña,España,Tienda gourmet,Web,2024-08-08
+625,Gastrobar La Paz,Galicia,A Coruña,España,Hostelería,Distribuidor,2024-02-28
+626,Hotel La Paz,Sur,Las Palmas de Gran Canaria,España,Hostelería,Feria,2023-12-24
+627,Mercado La Paz,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2022-12-26
+628,Gourmet Selección La Paz,Este,Palma,España,Distribuidor,Feria,2025-09-10
+629,Bodega La Paz,Galicia,A Coruña,España,Tienda gourmet,Feria,2025-07-04
+630,Supermercados Los Arcos,Galicia,Lugo,España,Gran cuenta,Web,2025-02-12
+631,Taberna Los Arcos,Galicia,Pontevedra,España,Hostelería,Distribuidor,2022-07-12
+632,Colmado Los Arcos,Norte,Oviedo,España,Tienda gourmet,Feria,2022-07-25
+633,Marisquería Los Arcos,Centro,Toledo,España,Hostelería,Web,2023-03-29
+634,Pulpería Los Arcos,Este,Barcelona,España,Hostelería,Distribuidor,2023-11-25
+635,Tienda Gourmet Los Arcos,Centro,Valladolid,España,Tienda gourmet,Web,2024-08-11
+636,Charcutería Los Arcos,Norte,Santander,España,Tienda gourmet,Comercial directo,2026-01-13
+637,Casa de Comidas Los Arcos,Centro,Cáceres,España,Hostelería,Distribuidor,2024-04-13
+638,Bar Los Arcos,Centro,Cáceres,España,Hostelería,Web,2025-01-25
+639,Cooperativa Los Arcos,Galicia,Vigo,España,Gran cuenta,Feria,2026-09-18
+640,Restaurante La Fuente,Centro,Cáceres,España,Hostelería,Web,2022-11-27
+641,Ultramarinos La Fuente,Internacional,Oporto,Portugal,Tienda gourmet,Distribuidor,2025-03-01
+642,Colmado La Fuente,Norte,San Sebastián,España,Tienda gourmet,Distribuidor,2022-02-12
+643,Cadena La Fuente,Sur,Sevilla,España,Gran cuenta,Distribuidor,2024-09-30
+644,Suministros Hosteleros La Fuente,Sur,Granada,España,Distribuidor,Feria,2022-12-10
+645,Gastrobar La Fuente,Norte,Pamplona,España,Hostelería,Feria,2026-07-23
+646,Hotel La Fuente,Este,Barcelona,España,Hostelería,Web,2026-02-14
+647,Mercado La Fuente,Internacional,París,Francia,Tienda gourmet,Web,2026-03-29
+648,Gourmet Selección La Fuente,Norte,Gijón,España,Distribuidor,Comercial directo,2025-01-09
+649,Asador La Fuente,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2023-01-08
+650,Restaurante El Pilar,Centro,Valladolid,España,Hostelería,Comercial directo,2024-03-12
+651,Taberna El Pilar,Internacional,Burdeos,Francia,Hostelería,Feria,2022-12-02
+652,Colmado El Pilar,Galicia,Ourense,España,Tienda gourmet,Web,2026-08-24
+653,Despensa El Pilar,Centro,Valladolid,España,Tienda gourmet,Comercial directo,2025-04-22
+654,Suministros Hosteleros El Pilar,Este,Palma,España,Distribuidor,Feria,2023-01-15
+655,Tienda Gourmet El Pilar,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Web,2025-12-13
+656,Logística Alimentaria El Pilar,Galicia,Santiago de Compostela,España,Distribuidor,Feria,2024-05-15
+657,Mercado El Pilar,Galicia,Ourense,España,Tienda gourmet,Feria,2023-09-14
+658,Ultramar El Pilar,Internacional,Lisboa,Portugal,Tienda gourmet,Feria,2024-05-05
+659,Asador El Pilar,Sur,Málaga,España,Hostelería,Comercial directo,2025-07-17
+660,Restaurante La Merced,Galicia,Lugo,España,Hostelería,Web,2024-03-03
+661,Ultramarinos La Merced,Este,Valencia,España,Tienda gourmet,Web,2023-03-18
+662,Mesón La Merced,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2024-02-18
+663,Despensa La Merced,Centro,Toledo,España,Tienda gourmet,Web,2023-10-29
+664,Mercados La Merced,Galicia,Pontevedra,España,Gran cuenta,Web,2024-04-10
+665,Gastrobar La Merced,Galicia,Lugo,España,Hostelería,Comercial directo,2026-03-25
+666,Hotel La Merced,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2025-04-23
+667,Mercado La Merced,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2024-01-11
+668,Ultramar La Merced,Centro,Segovia,España,Tienda gourmet,Web,2024-05-18
+669,Asador La Merced,Galicia,Vigo,España,Hostelería,Comercial directo,2026-07-31
+670,Delicatessen Las Flores,Sur,Granada,España,Tienda gourmet,Distribuidor,2023-09-14
+671,Comercial Las Flores,Centro,Salamanca,España,Distribuidor,Feria,2022-08-06
+672,Colmado Las Flores,Internacional,Ciudad de México,México,Tienda gourmet,Web,2022-05-19
+673,Marisquería Las Flores,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2023-08-30
+674,Vinoteca Las Flores,Centro,Segovia,España,Tienda gourmet,Comercial directo,2025-10-02
+675,Tienda Gourmet Las Flores,Internacional,París,Francia,Tienda gourmet,Web,2022-12-15
+676,Hotel Las Flores,Centro,Segovia,España,Hostelería,Feria,2024-04-23
+677,Casa de Comidas Las Flores,Centro,Segovia,España,Hostelería,Comercial directo,2024-01-29
+678,Ultramar Las Flores,Galicia,Vigo,España,Tienda gourmet,Feria,2023-03-30
+679,Asador Las Flores,Centro,Salamanca,España,Hostelería,Comercial directo,2024-07-04
+680,Restaurante El Olivo,Este,Girona,España,Hostelería,Comercial directo,2024-01-05
+681,Ultramarinos El Olivo,Galicia,Pontevedra,España,Tienda gourmet,Feria,2022-11-25
+682,Alimentación El Olivo,Galicia,A Coruña,España,Distribuidor,Comercial directo,2024-12-06
+683,Despensa El Olivo,Galicia,Lugo,España,Tienda gourmet,Web,2022-02-03
+684,Vinoteca El Olivo,Este,Alicante,España,Tienda gourmet,Comercial directo,2026-07-21
+685,Almacenes El Olivo,Internacional,Burdeos,Francia,Distribuidor,Distribuidor,2025-01-11
+686,Hotel El Olivo,Galicia,Vigo,España,Hostelería,Feria,2023-02-16
+687,Casa de Comidas El Olivo,Galicia,Lugo,España,Hostelería,Distribuidor,2024-08-16
+688,Bar El Olivo,Centro,Cáceres,España,Hostelería,Web,2025-09-07
+689,Asador El Olivo,Galicia,Lugo,España,Hostelería,Web,2022-04-08
+690,Restaurante La Encina,Sur,Sevilla,España,Hostelería,Distribuidor,2025-06-16
+691,Hipermercados La Encina,Este,Zaragoza,España,Gran cuenta,Distribuidor,2026-03-15
+692,Colmado La Encina,Norte,Gijón,España,Tienda gourmet,Web,2025-06-27
+693,Marisquería La Encina,Sur,Málaga,España,Hostelería,Feria,2024-12-07
+694,Suministros Hosteleros La Encina,Galicia,Vigo,España,Distribuidor,Comercial directo,2024-05-27
+695,Gastrobar La Encina,Norte,Pamplona,España,Hostelería,Feria,2022-11-01
+696,Hotel La Encina,Centro,Cáceres,España,Hostelería,Web,2025-06-27
+697,Hipercentro La Encina,Sur,Granada,España,Gran cuenta,Web,2022-03-03
+698,Economatos La Encina,Galicia,Pontevedra,España,Gran cuenta,Web,2022-10-03
+699,Bodega La Encina,Centro,Cáceres,España,Tienda gourmet,Comercial directo,2026-09-12
+700,Restaurante Los Pinos,Galicia,Ourense,España,Hostelería,Comercial directo,2025-12-08
+701,Ultramarinos Los Pinos,Norte,Bilbao,España,Tienda gourmet,Distribuidor,2023-04-26
+702,Colmado Los Pinos,Galicia,Ourense,España,Tienda gourmet,Feria,2023-06-18
+703,Despensa Los Pinos,Galicia,Pontevedra,España,Tienda gourmet,Distribuidor,2023-05-04
+704,Suministros Hosteleros Los Pinos,Centro,Segovia,España,Distribuidor,Web,2026-08-17
+705,Tienda Gourmet Los Pinos,Centro,Madrid,España,Tienda gourmet,Web,2026-08-15
+706,Charcutería Los Pinos,Este,Girona,España,Tienda gourmet,Web,2023-09-24
+707,Mercado Los Pinos,Centro,Valladolid,España,Tienda gourmet,Web,2024-09-15
+708,Gourmet Selección Los Pinos,Galicia,A Coruña,España,Distribuidor,Web,2023-11-07
+709,Provisiones Los Pinos,Galicia,Vigo,España,Distribuidor,Comercial directo,2025-09-05
+710,Delicatessen El Roble,Galicia,Lugo,España,Tienda gourmet,Web,2024-07-15
+711,Comercial El Roble,Este,Alicante,España,Distribuidor,Feria,2025-08-03
+712,Mesón El Roble,Centro,Madrid,España,Hostelería,Comercial directo,2025-07-06
+713,Despensa El Roble,Centro,Cáceres,España,Tienda gourmet,Comercial directo,2026-03-19
+714,Pulpería El Roble,Centro,Cáceres,España,Hostelería,Comercial directo,2024-06-24
+715,Almacenes El Roble,Centro,Salamanca,España,Distribuidor,Distribuidor,2024-04-28
+716,Hotel El Roble,Galicia,A Coruña,España,Hostelería,Comercial directo,2022-05-30
+717,Importaciones El Roble,Centro,Valladolid,España,Distribuidor,Web,2024-11-04
+718,Ultramar El Roble,Galicia,Ourense,España,Tienda gourmet,Web,2023-12-05
+719,Bodega El Roble,Centro,Segovia,España,Tienda gourmet,Web,2022-08-15
+720,Restaurante La Ermita,Sur,Cádiz,España,Hostelería,Distribuidor,2023-10-16
+721,Ultramarinos La Ermita,Norte,Bilbao,España,Tienda gourmet,Web,2023-12-30
+722,Mesón La Ermita,Sur,Granada,España,Hostelería,Feria,2026-02-18
+723,Despensa La Ermita,Este,Alicante,España,Tienda gourmet,Web,2026-03-16
+724,Vinoteca La Ermita,Galicia,Ourense,España,Tienda gourmet,Web,2025-02-08
+725,Tienda Gourmet La Ermita,Norte,Santander,España,Tienda gourmet,Web,2022-11-15
+726,Hotel La Ermita,Galicia,Vigo,España,Hostelería,Distribuidor,2024-09-20
+727,Casa de Comidas La Ermita,Galicia,Ourense,España,Hostelería,Feria,2025-04-18
+728,Bar La Ermita,Galicia,A Coruña,España,Hostelería,Comercial directo,2022-03-28
+729,Asador La Ermita,Galicia,A Coruña,España,Hostelería,Web,2026-11-15
+730,Restaurante El Molino,Galicia,Lugo,España,Hostelería,Comercial directo,2025-02-23
+731,Comercial El Molino,Norte,Bilbao,España,Distribuidor,Web,2026-09-26
+732,Mesón El Molino,Centro,Cáceres,España,Hostelería,Feria,2025-11-06
+733,Marisquería El Molino,Galicia,A Coruña,España,Hostelería,Distribuidor,2025-08-21
+734,Pulpería El Molino,Internacional,Lisboa,Portugal,Hostelería,Web,2026-10-20
+735,Tienda Gourmet El Molino,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2024-04-13
+736,Charcutería El Molino,Norte,Pamplona,España,Tienda gourmet,Comercial directo,2022-06-15
+737,Importaciones El Molino,Este,Barcelona,España,Distribuidor,Comercial directo,2025-06-29
+738,Bar El Molino,Centro,Salamanca,España,Hostelería,Comercial directo,2023-11-14
+739,Asador El Molino,Este,Barcelona,España,Hostelería,Web,2026-06-30
+740,Delicatessen La Torre,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2023-11-23
+741,Ultramarinos La Torre,Este,Barcelona,España,Tienda gourmet,Distribuidor,2022-04-29
+742,Mesón La Torre,Norte,San Sebastián,España,Hostelería,Distribuidor,2022-08-07
+743,Marisquería La Torre,Galicia,A Coruña,España,Hostelería,Web,2025-06-23
+744,Pulpería La Torre,Este,Girona,España,Hostelería,Distribuidor,2026-01-15
+745,Tienda Gourmet La Torre,Centro,Toledo,España,Tienda gourmet,Distribuidor,2025-12-09
+746,Superalimentación La Torre,Galicia,Pontevedra,España,Gran cuenta,Web,2024-03-21
+747,Mercado La Torre,Internacional,Londres,Reino Unido,Tienda gourmet,Comercial directo,2023-09-25
+748,Gourmet Selección La Torre,Este,Palma,España,Distribuidor,Distribuidor,2024-07-06
+749,Asador La Torre,Centro,Valladolid,España,Hostelería,Distribuidor,2023-01-05
+750,Delicatessen El Castillo,Centro,Madrid,España,Tienda gourmet,Comercial directo,2026-11-15
+751,Ultramarinos El Castillo,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Comercial directo,2024-08-15
+752,Mesón El Castillo,Galicia,Lugo,España,Hostelería,Comercial directo,2025-10-06
+753,Despensa El Castillo,Sur,Málaga,España,Tienda gourmet,Comercial directo,2023-10-12
+754,Vinoteca El Castillo,Galicia,Ourense,España,Tienda gourmet,Web,2024-04-18
+755,Autoservicios El Castillo,Galicia,Pontevedra,España,Gran cuenta,Comercial directo,2022-01-06
+756,Hotel El Castillo,Centro,Segovia,España,Hostelería,Web,2024-04-29
+757,Mercado El Castillo,Este,Alicante,España,Tienda gourmet,Comercial directo,2023-05-08
+758,Ultramar El Castillo,Centro,Valladolid,España,Tienda gourmet,Distribuidor,2022-05-30
+759,Bodega El Castillo,Centro,Madrid,España,Tienda gourmet,Distribuidor,2022-11-27
+760,Delicatessen La Estrella,Centro,Segovia,España,Tienda gourmet,Distribuidor,2026-08-09
+761,Ultramarinos La Estrella,Este,Girona,España,Tienda gourmet,Distribuidor,2025-01-08
+762,Colmado La Estrella,Norte,Pamplona,España,Tienda gourmet,Distribuidor,2026-03-02
+763,Despensa La Estrella,Galicia,A Coruña,España,Tienda gourmet,Feria,2026-12-05
+764,Vinoteca La Estrella,Internacional,París,Francia,Tienda gourmet,Distribuidor,2024-10-19
+765,Tienda Gourmet La Estrella,Centro,Salamanca,España,Tienda gourmet,Distribuidor,2024-05-14
+766,Logística Alimentaria La Estrella,Sur,Málaga,España,Distribuidor,Feria,2026-10-10
+767,Mercado La Estrella,Galicia,Ourense,España,Tienda gourmet,Web,2022-06-27
+768,Ultramar La Estrella,Galicia,Vigo,España,Tienda gourmet,Distribuidor,2026-06-15
+769,Asador La Estrella,Galicia,A Coruña,España,Hostelería,Feria,2023-10-11
+770,Restaurante El Sol,Internacional,Oporto,Portugal,Hostelería,Distribuidor,2022-07-09
+771,Hipermercados El Sol,Galicia,Santiago de Compostela,España,Gran cuenta,Feria,2022-09-16
+772,Mesón El Sol,Internacional,Oporto,Portugal,Hostelería,Web,2026-04-13
+773,Marisquería El Sol,Centro,Cáceres,España,Hostelería,Distribuidor,2025-10-13
+774,Pulpería El Sol,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2026-07-16
+775,Tienda Gourmet El Sol,Internacional,Londres,Reino Unido,Tienda gourmet,Distribuidor,2024-03-05
+776,Charcutería El Sol,Este,Valencia,España,Tienda gourmet,Web,2024-11-30
+777,Mercado El Sol,Internacional,París,Francia,Tienda gourmet,Distribuidor,2022-02-16
+778,Bar El Sol,Centro,Toledo,España,Hostelería,Web,2024-04-09
+779,Bodega El Sol,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2025-06-11
+780,Delicatessen La Luna,Centro,Cáceres,España,Tienda gourmet,Feria,2025-07-23
+781,Comercial La Luna,Este,Alicante,España,Distribuidor,Distribuidor,2023-12-17
+782,Mesón La Luna,Internacional,Oporto,Portugal,Hostelería,Comercial directo,2025-08-10
+783,Cash La Luna,Norte,Bilbao,España,Distribuidor,Web,2024-09-15
+784,Pulpería La Luna,Galicia,Lugo,España,Hostelería,Web,2026-08-01
+785,Gastrobar La Luna,Centro,Toledo,España,Hostelería,Distribuidor,2023-08-27
+786,Charcutería La Luna,Galicia,Pontevedra,España,Tienda gourmet,Web,2024-08-24
+787,Casa de Comidas La Luna,Galicia,A Coruña,España,Hostelería,Web,2025-11-06
+788,Bar La Luna,Centro,Toledo,España,Hostelería,Distribuidor,2025-01-02
+789,Provisiones La Luna,Norte,Oviedo,España,Distribuidor,Comercial directo,2026-01-11
+790,Delicatessen El Mar,Galicia,Lugo,España,Tienda gourmet,Web,2024-02-26
+791,Ultramarinos El Mar,Sur,Málaga,España,Tienda gourmet,Web,2025-02-28
+792,Mesón El Mar,Sur,Cádiz,España,Hostelería,Distribuidor,2023-10-07
+793,Cadena El Mar,Galicia,Vigo,España,Gran cuenta,Web,2024-07-08
+794,Suministros Hosteleros El Mar,Centro,Cáceres,España,Distribuidor,Comercial directo,2025-06-21
+795,Tienda Gourmet El Mar,Este,Valencia,España,Tienda gourmet,Web,2023-10-30
+796,Hotel El Mar,Galicia,Santiago de Compostela,España,Hostelería,Web,2026-10-10
+797,Mercado El Mar,Sur,Granada,España,Tienda gourmet,Comercial directo,2022-04-23
+798,Ultramar El Mar,Este,Girona,España,Tienda gourmet,Web,2022-12-07
+799,Asador El Mar,Galicia,Santiago de Compostela,España,Hostelería,Web,2025-07-06
+800,Distribuciones Atlántico,Galicia,Pontevedra,España,Distribuidor,Web,2025-09-28
+801,Comercial Atlántico,Centro,Toledo,España,Distribuidor,Web,2025-07-03
+802,Mesón Atlántico,Centro,Salamanca,España,Hostelería,Web,2025-06-25
+803,Marisquería Atlántico (Murcia),Sur,Murcia,España,Hostelería,Feria,2026-02-27
+804,Pulpería Atlántico,Este,Valencia,España,Hostelería,Comercial directo,2022-10-18
+805,Gastrobar Atlántico (Zaragoza),Este,Zaragoza,España,Hostelería,Web,2023-02-09
+806,Hotel Atlántico (Sevilla),Sur,Sevilla,España,Hostelería,Comercial directo,2026-08-09
+807,Mercado Atlántico (Málaga),Sur,Málaga,España,Tienda gourmet,Web,2025-04-15
+808,Bar Atlántico (Cáceres),Centro,Cáceres,España,Hostelería,Comercial directo,2026-10-20
+809,Bodega Atlántico (Santander),Norte,Santander,España,Tienda gourmet,Web,2023-03-16
+810,Delicatessen Arousa (Madrid),Centro,Madrid,España,Tienda gourmet,Feria,2025-01-13
+811,Taberna Arousa,Este,Girona,España,Hostelería,Comercial directo,2022-06-30
+812,Mesón Arousa (Burdeos),Internacional,Burdeos,Francia,Hostelería,Comercial directo,2025-09-20
+813,Despensa Arousa (Lugo),Galicia,Lugo,España,Tienda gourmet,Comercial directo,2026-11-13
+814,Pulpería Arousa,Este,Alicante,España,Hostelería,Web,2025-10-15
+815,Almacenes Arousa,Centro,Cáceres,España,Distribuidor,Web,2024-02-09
+816,Charcutería Arousa,Sur,Granada,España,Tienda gourmet,Distribuidor,2024-01-31
+817,Casa de Comidas Arousa,Centro,Salamanca,España,Hostelería,Web,2026-01-21
+818,Gourmet Selección Arousa,Centro,Madrid,España,Distribuidor,Comercial directo,2025-12-16
+819,Bodega Arousa,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2026-06-30
+820,Distribuciones Rías Baixas,Centro,Salamanca,España,Distribuidor,Web,2026-04-20
+821,Taberna Rías Baixas,Internacional,Ciudad de México,México,Hostelería,Feria,2026-10-24
+822,Mesón Rías Baixas (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Web,2026-03-27
+823,Despensa Rías Baixas (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Web,2025-08-15
+824,Pulpería Rías Baixas (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Web,2024-07-16
+825,Gastrobar Rías Baixas,Norte,Santander,España,Hostelería,Web,2022-05-10
+826,Hotel Rías Baixas,Galicia,Lugo,España,Hostelería,Web,2024-11-29
+827,Importaciones Rías Baixas,Galicia,Pontevedra,España,Distribuidor,Comercial directo,2022-09-21
+828,Ultramar Rías Baixas,Norte,Pamplona,España,Tienda gourmet,Web,2025-01-15
+829,Asador Rías Baixas,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2022-02-12
+830,Delicatessen O Grove (Ourense),Galicia,Ourense,España,Tienda gourmet,Web,2022-03-11
+831,Ultramarinos O Grove (Barcelona),Este,Barcelona,España,Tienda gourmet,Web,2025-03-16
+832,Alimentación O Grove (Lugo),Galicia,Lugo,España,Distribuidor,Comercial directo,2024-08-26
+833,Cash O Grove,Internacional,París,Francia,Distribuidor,Distribuidor,2026-10-10
+834,Suministros Hosteleros O Grove,Galicia,Ourense,España,Distribuidor,Web,2023-01-17
+835,Tienda Gourmet O Grove (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Distribuidor,2024-07-03
+836,Logística Alimentaria O Grove,Sur,Granada,España,Distribuidor,Web,2025-07-23
+837,Casa de Comidas O Grove,Norte,Santander,España,Hostelería,Comercial directo,2026-08-20
+838,Gourmet Selección O Grove,Centro,Madrid,España,Distribuidor,Feria,2025-02-18
+839,Provisiones O Grove,Sur,Málaga,España,Distribuidor,Web,2024-09-14
+840,Restaurante Cambados,Norte,San Sebastián,España,Hostelería,Web,2025-10-13
+841,Taberna Cambados (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Web,2026-01-11
+842,Colmado Cambados (Sevilla),Sur,Sevilla,España,Tienda gourmet,Web,2023-04-15
+843,Cash Cambados (San Sebastián),Norte,San Sebastián,España,Distribuidor,Web,2026-11-11
+844,Pulpería Cambados,Galicia,Vigo,España,Hostelería,Comercial directo,2025-02-02
+845,Almacenes Cambados,Galicia,Lugo,España,Distribuidor,Feria,2026-02-07
+846,Hotel Cambados (Barcelona),Este,Barcelona,España,Hostelería,Comercial directo,2023-04-05
+847,Casa de Comidas Cambados (Ourense),Galicia,Ourense,España,Hostelería,Comercial directo,2023-12-25
+848,Economatos Cambados,Galicia,Ourense,España,Gran cuenta,Comercial directo,2022-04-26
+849,Bodega Cambados,Sur,Murcia,España,Tienda gourmet,Web,2024-06-14
+850,Supermercados Fisterra,Norte,Bilbao,España,Gran cuenta,Web,2026-06-18
+851,Ultramarinos Fisterra (Oviedo),Norte,Oviedo,España,Tienda gourmet,Web,2024-07-16
+852,Colmado Fisterra,Este,Girona,España,Tienda gourmet,Web,2024-12-20
+853,Despensa Fisterra,Este,Alicante,España,Tienda gourmet,Web,2023-11-15
+854,Pulpería Fisterra,Este,Palma,España,Hostelería,Comercial directo,2022-05-12
+855,Gastrobar Fisterra,Este,Zaragoza,España,Hostelería,Comercial directo,2026-10-15
+856,Charcutería Fisterra,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2024-02-25
+857,Importaciones Fisterra,Norte,Oviedo,España,Distribuidor,Distribuidor,2026-01-25
+858,Bar Fisterra,Sur,Málaga,España,Hostelería,Web,2025-04-09
+859,Provisiones Fisterra,Este,Palma,España,Distribuidor,Distribuidor,2024-03-06
+860,Delicatessen Costa da Morte,Centro,Segovia,España,Tienda gourmet,Distribuidor,2022-03-30
+861,Comercial Costa da Morte,Galicia,Santiago de Compostela,España,Distribuidor,Web,2025-01-07
+862,Grupo Costa da Morte,Este,Barcelona,España,Gran cuenta,Comercial directo,2026-07-17
+863,Marisquería Costa da Morte (Vigo),Galicia,Vigo,España,Hostelería,Distribuidor,2024-11-28
+864,Pulpería Costa da Morte,Galicia,Ourense,España,Hostelería,Web,2023-12-03
+865,Tienda Gourmet Costa da Morte,Centro,Madrid,España,Tienda gourmet,Comercial directo,2025-12-24
+866,Hotel Costa da Morte,Galicia,Ourense,España,Hostelería,Web,2024-11-03
+867,Importaciones Costa da Morte,Sur,Cádiz,España,Distribuidor,Comercial directo,2025-04-21
+868,Ultramar Costa da Morte,Internacional,Ciudad de México,México,Tienda gourmet,Web,2025-11-13
+869,Bodega Costa da Morte (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2025-12-15
+870,Delicatessen Miño,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2023-01-10
+871,Comercial Miño (Murcia),Sur,Murcia,España,Distribuidor,Comercial directo,2023-04-12
+872,Colmado Miño,Centro,Segovia,España,Tienda gourmet,Distribuidor,2025-06-10
+873,Marisquería Miño,Centro,Valladolid,España,Hostelería,Comercial directo,2022-10-19
+874,Mercados Miño,Galicia,Vigo,España,Gran cuenta,Web,2023-05-28
+875,Autoservicios Miño,Este,Palma,España,Gran cuenta,Web,2023-12-11
+876,Charcutería Miño,Norte,Santander,España,Tienda gourmet,Comercial directo,2022-10-11
+877,Casa de Comidas Miño,Galicia,Lugo,España,Hostelería,Comercial directo,2026-03-26
+878,Ultramar Miño,Centro,Madrid,España,Tienda gourmet,Feria,2022-05-23
+879,Cooperativa Miño,Centro,Valladolid,España,Gran cuenta,Comercial directo,2025-12-03
+880,Restaurante Sil,Este,Palma,España,Hostelería,Comercial directo,2025-12-03
+881,Hipermercados Sil,Este,Girona,España,Gran cuenta,Distribuidor,2025-02-05
+882,Mesón Sil (Vigo),Galicia,Vigo,España,Hostelería,Comercial directo,2026-07-09
+883,Cadena Sil,Internacional,Burdeos,Francia,Gran cuenta,Feria,2022-03-01
+884,Mercados Sil,Este,Palma,España,Gran cuenta,Feria,2026-07-22
+885,Gastrobar Sil (Salamanca),Centro,Salamanca,España,Hostelería,Web,2024-10-10
+886,Charcutería Sil (Vigo),Galicia,Vigo,España,Tienda gourmet,Comercial directo,2026-04-06
+887,Mercado Sil,Galicia,Vigo,España,Tienda gourmet,Feria,2026-03-01
+888,Ultramar Sil,Galicia,Ourense,España,Tienda gourmet,Web,2025-04-11
+889,Bodega Sil,Este,Zaragoza,España,Tienda gourmet,Distribuidor,2024-12-11
+890,Supermercados Ulla,Sur,Sevilla,España,Gran cuenta,Feria,2026-04-19
+891,Ultramarinos Ulla (Murcia),Sur,Murcia,España,Tienda gourmet,Web,2025-02-17
+892,Alimentación Ulla,Internacional,París,Francia,Distribuidor,Web,2022-02-10
+893,Marisquería Ulla (Toledo),Centro,Toledo,España,Hostelería,Distribuidor,2026-09-19
+894,Pulpería Ulla,Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2025-02-15
+895,Tienda Gourmet Ulla,Norte,Bilbao,España,Tienda gourmet,Web,2024-04-14
+896,Hotel Ulla,Sur,Sevilla,España,Hostelería,Comercial directo,2023-12-30
+897,Importaciones Ulla,Centro,Toledo,España,Distribuidor,Feria,2022-05-07
+898,Gourmet Selección Ulla,Internacional,Ciudad de México,México,Distribuidor,Comercial directo,2022-03-27
+899,Provisiones Ulla,Norte,Bilbao,España,Distribuidor,Comercial directo,2024-12-12
+900,Restaurante Barbanza,Este,Palma,España,Hostelería,Comercial directo,2023-02-03
+901,Taberna Barbanza,Este,Alicante,España,Hostelería,Web,2026-04-27
+902,Colmado Barbanza,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2025-11-27
+903,Despensa Barbanza,Este,Barcelona,España,Tienda gourmet,Comercial directo,2023-10-15
+904,Pulpería Barbanza,Galicia,Pontevedra,España,Hostelería,Comercial directo,2022-08-17
+905,Tienda Gourmet Barbanza (Valladolid),Centro,Valladolid,España,Tienda gourmet,Comercial directo,2026-07-14
+906,Charcutería Barbanza,Centro,Toledo,España,Tienda gourmet,Feria,2024-07-05
+907,Mercado Barbanza,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2022-05-19
+908,Bar Barbanza,Centro,Salamanca,España,Hostelería,Comercial directo,2024-11-23
+909,Bodega Barbanza (Londres),Internacional,Londres,Reino Unido,Tienda gourmet,Comercial directo,2026-02-18
+910,Delicatessen Cíes,Centro,Madrid,España,Tienda gourmet,Comercial directo,2026-01-16
+911,Ultramarinos Cíes (Granada),Sur,Granada,España,Tienda gourmet,Distribuidor,2024-01-24
+912,Mesón Cíes,Este,Barcelona,España,Hostelería,Feria,2025-06-28
+913,Cash Cíes,Norte,Pamplona,España,Distribuidor,Feria,2022-08-02
+914,Pulpería Cíes,Centro,Cáceres,España,Hostelería,Distribuidor,2023-03-05
+915,Tienda Gourmet Cíes (Barcelona),Este,Barcelona,España,Tienda gourmet,Distribuidor,2022-06-20
+916,Hotel Cíes (A Coruña),Galicia,A Coruña,España,Hostelería,Comercial directo,2024-10-22
+917,Casa de Comidas Cíes,Este,Zaragoza,España,Hostelería,Comercial directo,2024-12-01
+918,Ultramar Cíes (Murcia),Sur,Murcia,España,Tienda gourmet,Distribuidor,2024-10-20
+919,Asador Cíes (Alicante),Este,Alicante,España,Hostelería,Distribuidor,2026-08-06
+920,Distribuciones Ons,Este,Barcelona,España,Distribuidor,Comercial directo,2023-12-26
+921,Taberna Ons (Cáceres),Centro,Cáceres,España,Hostelería,Comercial directo,2023-01-23
+922,Grupo Ons (A Coruña),Galicia,A Coruña,España,Gran cuenta,Distribuidor,2022-04-14
+923,Cadena Ons (Madrid),Centro,Madrid,España,Gran cuenta,Comercial directo,2024-09-24
+924,Suministros Hosteleros Ons,Galicia,Santiago de Compostela,España,Distribuidor,Comercial directo,2024-01-04
+925,Tienda Gourmet Ons (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2024-02-14
+926,Charcutería Ons,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2026-06-19
+927,Casa de Comidas Ons,Internacional,Burdeos,Francia,Hostelería,Feria,2024-10-10
+928,Ultramar Ons,Internacional,Burdeos,Francia,Tienda gourmet,Feria,2022-03-29
+929,Provisiones Ons,Este,Barcelona,España,Distribuidor,Comercial directo,2022-03-21
+930,Restaurante Sálvora,Galicia,Vigo,España,Hostelería,Comercial directo,2026-09-06
+931,Comercial Sálvora,Este,Zaragoza,España,Distribuidor,Web,2025-03-07
+932,Colmado Sálvora,Internacional,Ciudad de México,México,Tienda gourmet,Distribuidor,2025-01-03
+933,Cadena Sálvora,Galicia,Lugo,España,Gran cuenta,Web,2025-02-22
+934,Pulpería Sálvora (Girona),Este,Girona,España,Hostelería,Web,2022-03-11
+935,Tienda Gourmet Sálvora (Ourense),Galicia,Ourense,España,Tienda gourmet,Feria,2023-11-17
+936,Logística Alimentaria Sálvora,Centro,Segovia,España,Distribuidor,Web,2025-11-17
+937,Mercado Sálvora (Vigo),Galicia,Vigo,España,Tienda gourmet,Web,2024-08-13
+938,Bar Sálvora,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2024-07-23
+939,Provisiones Sálvora (Madrid),Centro,Madrid,España,Distribuidor,Web,2022-01-21
+940,Delicatessen Ortigueira (Pamplona),Norte,Pamplona,España,Tienda gourmet,Web,2024-10-03
+941,Ultramarinos Ortigueira (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Feria,2025-05-10
+942,Mesón Ortigueira,Sur,Cádiz,España,Hostelería,Distribuidor,2023-12-19
+943,Despensa Ortigueira (Lisboa),Internacional,Lisboa,Portugal,Tienda gourmet,Comercial directo,2023-08-25
+944,Vinoteca Ortigueira,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2026-01-28
+945,Autoservicios Ortigueira,Galicia,Pontevedra,España,Gran cuenta,Feria,2024-04-28
+946,Charcutería Ortigueira,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2025-10-05
+947,Hipercentro Ortigueira,Este,Barcelona,España,Gran cuenta,Distribuidor,2026-01-16
+948,Bar Ortigueira (Lisboa),Internacional,Lisboa,Portugal,Hostelería,Distribuidor,2026-03-04
+949,Asador Ortigueira,Este,Valencia,España,Hostelería,Comercial directo,2025-05-31
+950,Delicatessen As Mariñas,Norte,Bilbao,España,Tienda gourmet,Web,2026-08-20
+951,Ultramarinos As Mariñas (Vigo),Galicia,Vigo,España,Tienda gourmet,Web,2022-12-14
+952,Colmado As Mariñas (Vigo),Galicia,Vigo,España,Tienda gourmet,Feria,2026-07-29
+953,Despensa As Mariñas,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2022-08-21
+954,Suministros Hosteleros As Mariñas,Este,Girona,España,Distribuidor,Web,2026-10-24
+955,Autoservicios As Mariñas,Galicia,Vigo,España,Gran cuenta,Feria,2026-01-26
+956,Charcutería As Mariñas,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2026-10-16
+957,Mercado As Mariñas,Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2026-10-13
+958,Bar As Mariñas,Sur,Las Palmas de Gran Canaria,España,Hostelería,Comercial directo,2024-04-30
+959,Bodega As Mariñas,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2026-05-06
+960,Restaurante Bergantiños,Norte,Santander,España,Hostelería,Comercial directo,2022-09-29
+961,Ultramarinos Bergantiños,Internacional,Burdeos,Francia,Tienda gourmet,Web,2023-10-28
+962,Colmado Bergantiños (Sevilla),Sur,Sevilla,España,Tienda gourmet,Web,2024-02-22
+963,Cadena Bergantiños,Internacional,Oporto,Portugal,Gran cuenta,Comercial directo,2025-03-26
+964,Suministros Hosteleros Bergantiños (Valencia),Este,Valencia,España,Distribuidor,Web,2024-09-19
+965,Gastrobar Bergantiños,Galicia,Lugo,España,Hostelería,Distribuidor,2026-08-18
+966,Charcutería Bergantiños,Centro,Cáceres,España,Tienda gourmet,Distribuidor,2026-02-12
+967,Importaciones Bergantiños,Internacional,Londres,Reino Unido,Distribuidor,Comercial directo,2023-05-08
+968,Gourmet Selección Bergantiños,Internacional,Ciudad de México,México,Distribuidor,Distribuidor,2026-10-02
+969,Asador Bergantiños,Norte,Pamplona,España,Hostelería,Web,2026-07-31
+970,Restaurante O Morrazo,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2023-06-24
+971,Ultramarinos O Morrazo (Madrid),Centro,Madrid,España,Tienda gourmet,Web,2023-04-17
+972,Mesón O Morrazo (A Coruña),Galicia,A Coruña,España,Hostelería,Feria,2023-08-09
+973,Despensa O Morrazo (Girona),Este,Girona,España,Tienda gourmet,Comercial directo,2026-05-22
+974,Pulpería O Morrazo,Galicia,Lugo,España,Hostelería,Feria,2026-09-23
+975,Almacenes O Morrazo,Norte,San Sebastián,España,Distribuidor,Feria,2024-12-22
+976,Charcutería O Morrazo (Cádiz),Sur,Cádiz,España,Tienda gourmet,Comercial directo,2026-08-04
+977,Mercado O Morrazo (Valencia),Este,Valencia,España,Tienda gourmet,Web,2022-08-25
+978,Ultramar O Morrazo (Madrid),Centro,Madrid,España,Tienda gourmet,Comercial directo,2022-12-14
+979,Provisiones O Morrazo,Internacional,Londres,Reino Unido,Distribuidor,Comercial directo,2022-05-15
+980,Delicatessen Lérez,Sur,Cádiz,España,Tienda gourmet,Web,2026-08-26
+981,Ultramarinos Lérez (Oviedo),Norte,Oviedo,España,Tienda gourmet,Feria,2025-04-21
+982,Mesón Lérez (Lisboa),Internacional,Lisboa,Portugal,Hostelería,Web,2026-01-30
+983,Despensa Lérez,Norte,Oviedo,España,Tienda gourmet,Comercial directo,2023-09-08
+984,Pulpería Lérez (Málaga),Sur,Málaga,España,Hostelería,Feria,2025-01-03
+985,Gastrobar Lérez,Sur,Málaga,España,Hostelería,Web,2025-03-22
+986,Logística Alimentaria Lérez,Galicia,Ourense,España,Distribuidor,Feria,2026-06-14
+987,Casa de Comidas Lérez,Este,Barcelona,España,Hostelería,Feria,2024-03-24
+988,Ultramar Lérez (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2024-08-27
+989,Asador Lérez,Galicia,Lugo,España,Hostelería,Comercial directo,2024-11-18
+990,Restaurante Tambre,Norte,Gijón,España,Hostelería,Comercial directo,2024-02-12
+991,Ultramarinos Tambre,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Web,2024-12-02
+992,Colmado Tambre,Internacional,Burdeos,Francia,Tienda gourmet,Web,2022-03-22
+993,Marisquería Tambre (Zaragoza),Este,Zaragoza,España,Hostelería,Web,2024-06-08
+994,Pulpería Tambre,Galicia,Ourense,España,Hostelería,Web,2025-03-20
+995,Tienda Gourmet Tambre (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2026-02-16
+996,Hotel Tambre,Norte,Bilbao,España,Hostelería,Distribuidor,2022-01-17
+997,Mercado Tambre (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Distribuidor,2025-09-16
+998,Gourmet Selección Tambre (Alicante),Este,Alicante,España,Distribuidor,Feria,2025-07-18
+999,Bodega Tambre (Valladolid),Centro,Valladolid,España,Tienda gourmet,Web,2023-01-25
+1000,Supermercados Cantábrico,Norte,Bilbao,España,Gran cuenta,Comercial directo,2022-04-17
+1001,Taberna Cantábrico (Vigo),Galicia,Vigo,España,Hostelería,Distribuidor,2025-03-20
+1002,Alimentación Cantábrico,Galicia,Pontevedra,España,Distribuidor,Web,2022-03-15
+1003,Cash Cantábrico,Centro,Madrid,España,Distribuidor,Feria,2022-05-20
+1004,Vinoteca Cantábrico (Valladolid),Centro,Valladolid,España,Tienda gourmet,Web,2024-01-09
+1005,Almacenes Cantábrico,Galicia,Santiago de Compostela,España,Distribuidor,Feria,2026-10-20
+1006,Charcutería Cantábrico,Sur,Sevilla,España,Tienda gourmet,Web,2023-05-24
+1007,Casa de Comidas Cantábrico,Centro,Segovia,España,Hostelería,Web,2026-05-12
+1008,Gourmet Selección Cantábrico,Norte,Pamplona,España,Distribuidor,Distribuidor,2025-07-20
+1009,Bodega Cantábrico (Alicante),Este,Alicante,España,Tienda gourmet,Comercial directo,2024-09-03
+1010,Delicatessen Mediterráneo,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2025-03-03
+1011,Ultramarinos Mediterráneo (Toledo),Centro,Toledo,España,Tienda gourmet,Distribuidor,2025-08-05
+1012,Colmado Mediterráneo,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2024-11-09
+1013,Despensa Mediterráneo (Cádiz),Sur,Cádiz,España,Tienda gourmet,Comercial directo,2022-03-29
+1014,Mercados Mediterráneo,Internacional,Oporto,Portugal,Gran cuenta,Distribuidor,2026-10-30
+1015,Autoservicios Mediterráneo,Galicia,Vigo,España,Gran cuenta,Comercial directo,2023-09-12
+1016,Charcutería Mediterráneo,Norte,Gijón,España,Tienda gourmet,Comercial directo,2024-07-11
+1017,Mercado Mediterráneo,Centro,Toledo,España,Tienda gourmet,Distribuidor,2025-04-23
+1018,Bar Mediterráneo,Galicia,Vigo,España,Hostelería,Comercial directo,2022-09-21
+1019,Bodega Mediterráneo (Lisboa),Internacional,Lisboa,Portugal,Tienda gourmet,Feria,2024-02-24
+1020,Restaurante Retiro,Norte,San Sebastián,España,Hostelería,Web,2025-12-26
+1021,Taberna Retiro,Internacional,Lisboa,Portugal,Hostelería,Comercial directo,2024-05-20
+1022,Alimentación Retiro,Centro,Cáceres,España,Distribuidor,Comercial directo,2023-07-25
+1023,Despensa Retiro (Vigo),Galicia,Vigo,España,Tienda gourmet,Comercial directo,2024-09-25
+1024,Mercados Retiro,Internacional,Lisboa,Portugal,Gran cuenta,Distribuidor,2025-02-07
+1025,Gastrobar Retiro,Este,Girona,España,Hostelería,Distribuidor,2023-04-23
+1026,Hotel Retiro,Este,Alicante,España,Hostelería,Distribuidor,2026-04-23
+1027,Casa de Comidas Retiro,Sur,Sevilla,España,Hostelería,Distribuidor,2025-01-07
+1028,Bar Retiro,Este,Girona,España,Hostelería,Comercial directo,2026-07-22
+1029,Asador Retiro,Galicia,Lugo,España,Hostelería,Comercial directo,2022-07-24
+1030,Restaurante Castellana,Galicia,Ourense,España,Hostelería,Distribuidor,2023-11-26
+1031,Comercial Castellana,Norte,Bilbao,España,Distribuidor,Web,2026-03-05
+1032,Mesón Castellana,Este,Zaragoza,España,Hostelería,Comercial directo,2025-10-06
+1033,Marisquería Castellana (Málaga),Sur,Málaga,España,Hostelería,Web,2024-12-14
+1034,Vinoteca Castellana,Este,Valencia,España,Tienda gourmet,Comercial directo,2024-09-05
+1035,Tienda Gourmet Castellana (Valladolid),Centro,Valladolid,España,Tienda gourmet,Distribuidor,2025-11-11
+1036,Hotel Castellana (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Web,2024-07-01
+1037,Mercado Castellana,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2022-11-28
+1038,Ultramar Castellana,Centro,Madrid,España,Tienda gourmet,Web,2023-06-21
+1039,Bodega Castellana (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Web,2022-09-29
+1040,Supermercados Triana,Centro,Salamanca,España,Gran cuenta,Feria,2025-04-18
+1041,Ultramarinos Triana (Pontevedra),Galicia,Pontevedra,España,Tienda gourmet,Web,2023-11-04
+1042,Grupo Triana,Este,Valencia,España,Gran cuenta,Feria,2023-10-22
+1043,Marisquería Triana,Sur,Málaga,España,Hostelería,Distribuidor,2026-06-08
+1044,Pulpería Triana,Galicia,A Coruña,España,Hostelería,Web,2024-04-15
+1045,Gastrobar Triana,Centro,Toledo,España,Hostelería,Comercial directo,2026-09-08
+1046,Hotel Triana (Valencia),Este,Valencia,España,Hostelería,Web,2022-07-27
+1047,Hipercentro Triana,Galicia,Lugo,España,Gran cuenta,Distribuidor,2024-12-07
+1048,Gourmet Selección Triana,Internacional,Oporto,Portugal,Distribuidor,Comercial directo,2024-11-01
+1049,Asador Triana (A Coruña),Galicia,A Coruña,España,Hostelería,Distribuidor,2023-12-01
+1050,Restaurante Albaicín (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2026-03-12
+1051,Ultramarinos Albaicín (Ourense),Galicia,Ourense,España,Tienda gourmet,Comercial directo,2022-10-21
+1052,Mesón Albaicín,Centro,Valladolid,España,Hostelería,Feria,2023-08-26
+1053,Cash Albaicín (Salamanca),Centro,Salamanca,España,Distribuidor,Web,2023-05-06
+1054,Pulpería Albaicín (Ourense),Galicia,Ourense,España,Hostelería,Distribuidor,2024-08-01
+1055,Almacenes Albaicín (Málaga),Sur,Málaga,España,Distribuidor,Comercial directo,2023-05-05
+1056,Logística Alimentaria Albaicín,Centro,Toledo,España,Distribuidor,Comercial directo,2026-11-19
+1057,Casa de Comidas Albaicín,Este,Zaragoza,España,Hostelería,Comercial directo,2026-09-18
+1058,Economatos Albaicín,Galicia,A Coruña,España,Gran cuenta,Comercial directo,2023-04-14
+1059,Bodega Albaicín (Ourense),Galicia,Ourense,España,Tienda gourmet,Web,2024-07-04
+1060,Supermercados Ebro,Galicia,A Coruña,España,Gran cuenta,Web,2024-02-17
+1061,Taberna Ebro,Este,Girona,España,Hostelería,Feria,2025-09-24
+1062,Mesón Ebro,Internacional,Burdeos,Francia,Hostelería,Comercial directo,2025-12-09
+1063,Marisquería Ebro (Cáceres),Centro,Cáceres,España,Hostelería,Comercial directo,2024-02-10
+1064,Pulpería Ebro,Internacional,Londres,Reino Unido,Hostelería,Distribuidor,2024-01-24
+1065,Gastrobar Ebro,Este,Zaragoza,España,Hostelería,Web,2026-08-24
+1066,Hotel Ebro,Norte,Bilbao,España,Hostelería,Web,2024-07-14
+1067,Casa de Comidas Ebro,Sur,Málaga,España,Hostelería,Feria,2026-06-09
+1068,Bar Ebro,Internacional,Burdeos,Francia,Hostelería,Feria,2026-01-04
+1069,Asador Ebro (A Coruña),Galicia,A Coruña,España,Hostelería,Comercial directo,2026-06-25
+1070,Restaurante Duero,Galicia,A Coruña,España,Hostelería,Distribuidor,2025-09-14
+1071,Ultramarinos Duero,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2026-03-28
+1072,Mesón Duero,Norte,San Sebastián,España,Hostelería,Comercial directo,2024-07-11
+1073,Despensa Duero,Centro,Salamanca,España,Tienda gourmet,Comercial directo,2023-08-20
+1074,Vinoteca Duero,Centro,Salamanca,España,Tienda gourmet,Web,2022-10-22
+1075,Tienda Gourmet Duero (Girona),Este,Girona,España,Tienda gourmet,Comercial directo,2023-01-31
+1076,Charcutería Duero (Pontevedra),Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2026-09-04
+1077,Casa de Comidas Duero,Este,Palma,España,Hostelería,Distribuidor,2022-06-10
+1078,Ultramar Duero (Toledo),Centro,Toledo,España,Tienda gourmet,Web,2022-06-27
+1079,Bodega Duero,Este,Barcelona,España,Tienda gourmet,Web,2024-12-08
+1080,Restaurante Tajo,Norte,Santander,España,Hostelería,Web,2026-10-31
+1081,Taberna Tajo (Las Palmas de Gran Canaria),Sur,Las Palmas de Gran Canaria,España,Hostelería,Web,2023-03-05
+1082,Alimentación Tajo,Galicia,Ourense,España,Distribuidor,Comercial directo,2024-01-02
+1083,Marisquería Tajo,Centro,Cáceres,España,Hostelería,Comercial directo,2022-09-29
+1084,Vinoteca Tajo (Segovia),Centro,Segovia,España,Tienda gourmet,Distribuidor,2025-09-16
+1085,Gastrobar Tajo,Galicia,A Coruña,España,Hostelería,Web,2024-07-12
+1086,Charcutería Tajo,Internacional,Ciudad de México,México,Tienda gourmet,Distribuidor,2026-08-15
+1087,Mercado Tajo,Galicia,Lugo,España,Tienda gourmet,Web,2026-06-02
+1088,Gourmet Selección Tajo,Centro,Salamanca,España,Distribuidor,Web,2025-05-06
+1089,Bodega Tajo (Girona),Este,Girona,España,Tienda gourmet,Web,2024-03-22
+1090,Distribuciones Guadalquivir,Galicia,Ourense,España,Distribuidor,Web,2024-04-22
+1091,Hipermercados Guadalquivir,Centro,Toledo,España,Gran cuenta,Comercial directo,2024-02-13
+1092,Colmado Guadalquivir (Ourense),Galicia,Ourense,España,Tienda gourmet,Comercial directo,2025-08-23
+1093,Despensa Guadalquivir (Valladolid),Centro,Valladolid,España,Tienda gourmet,Web,2025-08-29
+1094,Vinoteca Guadalquivir,Este,Girona,España,Tienda gourmet,Comercial directo,2026-07-09
+1095,Tienda Gourmet Guadalquivir (Alicante),Este,Alicante,España,Tienda gourmet,Comercial directo,2024-01-31
+1096,Charcutería Guadalquivir (Gijón),Norte,Gijón,España,Tienda gourmet,Web,2026-06-07
+1097,Casa de Comidas Guadalquivir,Centro,Salamanca,España,Hostelería,Web,2026-06-29
+1098,Bar Guadalquivir,Sur,Cádiz,España,Hostelería,Web,2023-12-15
+1099,Bodega Guadalquivir,Centro,Salamanca,España,Tienda gourmet,Web,2024-12-11
+1100,Delicatessen Montjuïc,Este,Palma,España,Tienda gourmet,Feria,2023-09-06
+1101,Ultramarinos Montjuïc,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2024-05-18
+1102,Mesón Montjuïc,Galicia,Vigo,España,Hostelería,Feria,2025-06-18
+1103,Marisquería Montjuïc,Galicia,Pontevedra,España,Hostelería,Distribuidor,2025-03-07
+1104,Mercados Montjuïc,Internacional,París,Francia,Gran cuenta,Comercial directo,2022-12-29
+1105,Gastrobar Montjuïc (París),Internacional,París,Francia,Hostelería,Feria,2023-09-16
+1106,Charcutería Montjuïc,Internacional,Londres,Reino Unido,Tienda gourmet,Comercial directo,2023-07-29
+1107,Casa de Comidas Montjuïc (Toledo),Centro,Toledo,España,Hostelería,Comercial directo,2024-10-19
+1108,Gourmet Selección Montjuïc,Galicia,Ourense,España,Distribuidor,Comercial directo,2024-01-22
+1109,Asador Montjuïc (Ourense),Galicia,Ourense,España,Hostelería,Web,2023-03-27
+1110,Delicatessen Turia,Este,Palma,España,Tienda gourmet,Distribuidor,2023-03-26
+1111,Taberna Turia,Norte,San Sebastián,España,Hostelería,Comercial directo,2025-06-15
+1112,Colmado Turia (Cáceres),Centro,Cáceres,España,Tienda gourmet,Distribuidor,2025-05-24
+1113,Marisquería Turia,Centro,Salamanca,España,Hostelería,Distribuidor,2023-06-06
+1114,Pulpería Turia,Este,Alicante,España,Hostelería,Comercial directo,2024-12-05
+1115,Tienda Gourmet Turia (Granada),Sur,Granada,España,Tienda gourmet,Feria,2023-04-06
+1116,Charcutería Turia (Salamanca),Centro,Salamanca,España,Tienda gourmet,Feria,2025-08-05
+1117,Casa de Comidas Turia,Norte,Pamplona,España,Hostelería,Feria,2024-01-11
+1118,Bar Turia,Internacional,Ciudad de México,México,Hostelería,Web,2022-02-13
+1119,Asador Turia,Norte,Bilbao,España,Hostelería,Web,2026-07-23
+1120,Delicatessen Alhambra (Granada),Sur,Granada,España,Tienda gourmet,Distribuidor,2023-09-05
+1121,Comercial Alhambra,Norte,Santander,España,Distribuidor,Distribuidor,2026-09-19
+1122,Colmado Alhambra,Internacional,Oporto,Portugal,Tienda gourmet,Comercial directo,2026-02-21
+1123,Marisquería Alhambra,Este,Alicante,España,Hostelería,Web,2024-02-29
+1124,Suministros Hosteleros Alhambra,Sur,Murcia,España,Distribuidor,Distribuidor,2024-02-09
+1125,Gastrobar Alhambra (Lugo),Galicia,Lugo,España,Hostelería,Web,2023-10-07
+1126,Charcutería Alhambra,Galicia,Lugo,España,Tienda gourmet,Feria,2023-04-01
+1127,Casa de Comidas Alhambra,Internacional,París,Francia,Hostelería,Comercial directo,2022-11-03
+1128,Bar Alhambra,Galicia,Vigo,España,Hostelería,Feria,2025-02-23
+1129,Asador Alhambra,Internacional,Burdeos,Francia,Hostelería,Web,2026-03-22
+1130,Supermercados Giralda,Este,Palma,España,Gran cuenta,Distribuidor,2025-08-09
+1131,Ultramarinos Giralda,Centro,Cáceres,España,Tienda gourmet,Feria,2023-04-12
+1132,Mesón Giralda (Valencia),Este,Valencia,España,Hostelería,Web,2025-06-27
+1133,Despensa Giralda,Galicia,Pontevedra,España,Tienda gourmet,Feria,2025-08-11
+1134,Pulpería Giralda,Internacional,Oporto,Portugal,Hostelería,Web,2024-10-21
+1135,Gastrobar Giralda,Centro,Toledo,España,Hostelería,Web,2025-02-17
+1136,Charcutería Giralda,Este,Girona,España,Tienda gourmet,Web,2025-07-06
+1137,Casa de Comidas Giralda,Galicia,Pontevedra,España,Hostelería,Distribuidor,2023-04-27
+1138,Bar Giralda,Internacional,Lisboa,Portugal,Hostelería,Feria,2026-01-30
+1139,Bodega Giralda,Centro,Valladolid,España,Tienda gourmet,Distribuidor,2025-02-27
+1140,Supermercados Sierra,Norte,Gijón,España,Gran cuenta,Distribuidor,2026-03-16
+1141,Hipermercados Sierra,Galicia,Santiago de Compostela,España,Gran cuenta,Comercial directo,2023-07-25
+1142,Mesón Sierra (Málaga),Sur,Málaga,España,Hostelería,Comercial directo,2022-01-23
+1143,Cadena Sierra,Galicia,Lugo,España,Gran cuenta,Comercial directo,2025-02-05
+1144,Mercados Sierra,Galicia,A Coruña,España,Gran cuenta,Comercial directo,2024-08-10
+1145,Gastrobar Sierra (Barcelona),Este,Barcelona,España,Hostelería,Distribuidor,2023-03-16
+1146,Charcutería Sierra (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Feria,2026-04-30
+1147,Mercado Sierra,Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2022-02-27
+1148,Ultramar Sierra,Galicia,Pontevedra,España,Tienda gourmet,Comercial directo,2024-11-19
+1149,Asador Sierra (A Coruña),Galicia,A Coruña,España,Hostelería,Feria,2026-08-11
+1150,Restaurante Vega,Galicia,Lugo,España,Hostelería,Comercial directo,2023-02-17
+1151,Comercial Vega,Galicia,Vigo,España,Distribuidor,Web,2026-01-25
+1152,Colmado Vega (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Feria,2024-04-17
+1153,Despensa Vega,Internacional,París,Francia,Tienda gourmet,Web,2022-04-08
+1154,Pulpería Vega (Vigo),Galicia,Vigo,España,Hostelería,Web,2026-01-21
+1155,Almacenes Vega,Sur,Las Palmas de Gran Canaria,España,Distribuidor,Web,2024-02-07
+1156,Hotel Vega (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Feria,2026-08-22
+1157,Mercado Vega (Lugo),Galicia,Lugo,España,Tienda gourmet,Web,2024-03-19
+1158,Bar Vega (Pontevedra),Galicia,Pontevedra,España,Hostelería,Web,2024-07-01
+1159,Bodega Vega,Centro,Madrid,España,Tienda gourmet,Feria,2024-06-08
+1160,Delicatessen Ribera,Centro,Cáceres,España,Tienda gourmet,Comercial directo,2022-03-30
+1161,Taberna Ribera,Galicia,Ourense,España,Hostelería,Web,2023-10-18
+1162,Mesón Ribera (Valencia),Este,Valencia,España,Hostelería,Comercial directo,2026-03-20
+1163,Marisquería Ribera,Este,Girona,España,Hostelería,Comercial directo,2025-04-24
+1164,Suministros Hosteleros Ribera (Alicante),Este,Alicante,España,Distribuidor,Feria,2025-08-07
+1165,Tienda Gourmet Ribera,Este,Alicante,España,Tienda gourmet,Comercial directo,2024-05-15
+1166,Logística Alimentaria Ribera,Este,Zaragoza,España,Distribuidor,Distribuidor,2026-03-31
+1167,Mercado Ribera (Vigo),Galicia,Vigo,España,Tienda gourmet,Feria,2024-09-23
+1168,Bar Ribera (Segovia),Centro,Segovia,España,Hostelería,Comercial directo,2022-06-14
+1169,Provisiones Ribera,Centro,Salamanca,España,Distribuidor,Web,2026-06-12
+1170,Distribuciones Prado,Centro,Cáceres,España,Distribuidor,Feria,2024-06-05
+1171,Hipermercados Prado,Este,Barcelona,España,Gran cuenta,Web,2024-09-27
+1172,Mesón Prado,Galicia,A Coruña,España,Hostelería,Web,2024-10-15
+1173,Marisquería Prado (Burdeos),Internacional,Burdeos,Francia,Hostelería,Web,2026-02-09
+1174,Pulpería Prado (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2025-08-21
+1175,Gastrobar Prado,Galicia,A Coruña,España,Hostelería,Feria,2026-02-08
+1176,Charcutería Prado,Galicia,A Coruña,España,Tienda gourmet,Distribuidor,2024-11-12
+1177,Importaciones Prado,Centro,Cáceres,España,Distribuidor,Comercial directo,2023-07-12
+1178,Ultramar Prado,Internacional,Ciudad de México,México,Tienda gourmet,Web,2024-05-31
+1179,Bodega Prado,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Web,2022-10-25
+1180,Distribuciones Mirador,Centro,Salamanca,España,Distribuidor,Comercial directo,2024-06-13
+1181,Taberna Mirador,Este,Girona,España,Hostelería,Web,2024-01-01
+1182,Colmado Mirador,Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2022-02-03
+1183,Marisquería Mirador (Lugo),Galicia,Lugo,España,Hostelería,Distribuidor,2025-12-22
+1184,Vinoteca Mirador,Galicia,Ourense,España,Tienda gourmet,Web,2026-05-09
+1185,Tienda Gourmet Mirador,Norte,Pamplona,España,Tienda gourmet,Distribuidor,2025-11-02
+1186,Charcutería Mirador,Internacional,Ciudad de México,México,Tienda gourmet,Web,2023-11-23
+1187,Mercado Mirador (Cáceres),Centro,Cáceres,España,Tienda gourmet,Web,2023-03-14
+1188,Bar Mirador,Galicia,Lugo,España,Hostelería,Distribuidor,2024-06-29
+1189,Bodega Mirador,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2023-07-20
+1190,Delicatessen Horizonte (Segovia),Centro,Segovia,España,Tienda gourmet,Distribuidor,2025-05-04
+1191,Comercial Horizonte,Este,Girona,España,Distribuidor,Web,2025-01-02
+1192,Alimentación Horizonte (Oviedo),Norte,Oviedo,España,Distribuidor,Comercial directo,2025-10-08
+1193,Despensa Horizonte,Galicia,Vigo,España,Tienda gourmet,Web,2022-10-02
+1194,Pulpería Horizonte,Sur,Sevilla,España,Hostelería,Distribuidor,2025-12-19
+1195,Gastrobar Horizonte,Galicia,Pontevedra,España,Hostelería,Web,2023-12-14
+1196,Charcutería Horizonte,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2026-05-04
+1197,Casa de Comidas Horizonte,Galicia,A Coruña,España,Hostelería,Feria,2023-03-07
+1198,Bar Horizonte (Toledo),Centro,Toledo,España,Hostelería,Web,2022-08-24
+1199,Bodega Horizonte (Las Palmas de Gran Canaria),Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Comercial directo,2022-11-04
+1200,Restaurante Aurora,Galicia,Santiago de Compostela,España,Hostelería,Feria,2026-03-27
+1201,Ultramarinos Aurora (Vigo),Galicia,Vigo,España,Tienda gourmet,Comercial directo,2024-04-01
+1202,Alimentación Aurora,Este,Girona,España,Distribuidor,Comercial directo,2025-12-09
+1203,Despensa Aurora,Este,Alicante,España,Tienda gourmet,Distribuidor,2026-01-11
+1204,Suministros Hosteleros Aurora,Centro,Toledo,España,Distribuidor,Web,2024-09-14
+1205,Tienda Gourmet Aurora (Madrid),Centro,Madrid,España,Tienda gourmet,Feria,2022-11-10
+1206,Hotel Aurora,Sur,Murcia,España,Hostelería,Feria,2026-09-21
+1207,Mercado Aurora,Sur,Cádiz,España,Tienda gourmet,Web,2022-09-07
+1208,Bar Aurora (Lugo),Galicia,Lugo,España,Hostelería,Web,2023-06-27
+1209,Bodega Aurora,Galicia,Pontevedra,España,Tienda gourmet,Feria,2026-03-18
+1210,Distribuciones Faro,Centro,Valladolid,España,Distribuidor,Web,2022-12-15
+1211,Hipermercados Faro,Galicia,Pontevedra,España,Gran cuenta,Web,2026-11-14
+1212,Alimentación Faro,Este,Palma,España,Distribuidor,Comercial directo,2022-04-17
+1213,Cash Faro,Galicia,Ourense,España,Distribuidor,Comercial directo,2022-06-23
+1214,Mercados Faro,Este,Alicante,España,Gran cuenta,Comercial directo,2026-08-12
+1215,Almacenes Faro,Este,Palma,España,Distribuidor,Distribuidor,2024-08-31
+1216,Charcutería Faro,Centro,Salamanca,España,Tienda gourmet,Web,2025-07-10
+1217,Mercado Faro (Santander),Norte,Santander,España,Tienda gourmet,Comercial directo,2022-08-23
+1218,Gourmet Selección Faro,Galicia,Vigo,España,Distribuidor,Feria,2022-10-10
+1219,Asador Faro (Vigo),Galicia,Vigo,España,Hostelería,Distribuidor,2022-05-10
+1220,Delicatessen Puerto (Lugo),Galicia,Lugo,España,Tienda gourmet,Distribuidor,2025-02-17
+1221,Ultramarinos Puerto,Centro,Valladolid,España,Tienda gourmet,Web,2023-10-13
+1222,Grupo Puerto,Galicia,Santiago de Compostela,España,Gran cuenta,Distribuidor,2024-08-14
+1223,Despensa Puerto (Palma),Este,Palma,España,Tienda gourmet,Web,2022-05-30
+1224,Vinoteca Puerto,Norte,Bilbao,España,Tienda gourmet,Web,2025-11-29
+1225,Autoservicios Puerto,Norte,San Sebastián,España,Gran cuenta,Web,2026-06-12
+1226,Hotel Puerto,Galicia,Lugo,España,Hostelería,Web,2022-04-25
+1227,Casa de Comidas Puerto,Este,Alicante,España,Hostelería,Distribuidor,2026-03-30
+1228,Economatos Puerto (A Coruña),Galicia,A Coruña,España,Gran cuenta,Feria,2024-08-09
+1229,Provisiones Puerto (Palma),Este,Palma,España,Distribuidor,Comercial directo,2022-01-02
+1230,Delicatessen Lonja,Galicia,Vigo,España,Tienda gourmet,Comercial directo,2026-05-18
+1231,Taberna Lonja,Sur,Granada,España,Hostelería,Web,2024-06-30
+1232,Colmado Lonja,Norte,Bilbao,España,Tienda gourmet,Comercial directo,2024-10-29
+1233,Marisquería Lonja,Centro,Salamanca,España,Hostelería,Web,2025-08-20
+1234,Pulpería Lonja,Galicia,A Coruña,España,Hostelería,Comercial directo,2025-01-15
+1235,Tienda Gourmet Lonja (Lisboa),Internacional,Lisboa,Portugal,Tienda gourmet,Feria,2026-03-18
+1236,Charcutería Lonja (Vigo),Galicia,Vigo,España,Tienda gourmet,Feria,2024-05-29
+1237,Importaciones Lonja,Galicia,Santiago de Compostela,España,Distribuidor,Web,2023-06-15
+1238,Economatos Lonja,Sur,Sevilla,España,Gran cuenta,Distribuidor,2026-05-06
+1239,Bodega Lonja,Centro,Toledo,España,Tienda gourmet,Feria,2024-02-02
+1240,Restaurante Muelle (Santander),Norte,Santander,España,Hostelería,Web,2022-01-02
+1241,Ultramarinos Muelle (Pontevedra),Galicia,Pontevedra,España,Tienda gourmet,Distribuidor,2022-06-15
+1242,Colmado Muelle,Este,Alicante,España,Tienda gourmet,Web,2026-08-02
+1243,Marisquería Muelle,Sur,Murcia,España,Hostelería,Comercial directo,2022-11-03
+1244,Suministros Hosteleros Muelle,Galicia,Pontevedra,España,Distribuidor,Comercial directo,2022-08-13
+1245,Tienda Gourmet Muelle (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Comercial directo,2023-01-25
+1246,Charcutería Muelle,Internacional,Oporto,Portugal,Tienda gourmet,Comercial directo,2025-09-15
+1247,Mercado Muelle (Ourense),Galicia,Ourense,España,Tienda gourmet,Web,2022-06-03
+1248,Economatos Muelle,Este,Girona,España,Gran cuenta,Comercial directo,2023-09-10
+1249,Bodega Muelle,Galicia,Ourense,España,Tienda gourmet,Web,2025-07-12
+1250,Supermercados Marea,Este,Girona,España,Gran cuenta,Comercial directo,2026-02-23
+1251,Ultramarinos Marea (Segovia),Centro,Segovia,España,Tienda gourmet,Web,2024-06-08
+1252,Colmado Marea,Sur,Granada,España,Tienda gourmet,Web,2023-12-02
+1253,Despensa Marea,Centro,Salamanca,España,Tienda gourmet,Comercial directo,2024-01-08
+1254,Vinoteca Marea (Barcelona),Este,Barcelona,España,Tienda gourmet,Comercial directo,2025-02-11
+1255,Gastrobar Marea,Galicia,Vigo,España,Hostelería,Web,2026-04-05
+1256,Logística Alimentaria Marea,Internacional,Ciudad de México,México,Distribuidor,Comercial directo,2025-10-02
+1257,Mercado Marea (Londres),Internacional,Londres,Reino Unido,Tienda gourmet,Feria,2023-05-28
+1258,Ultramar Marea,Centro,Salamanca,España,Tienda gourmet,Comercial directo,2026-07-08
+1259,Asador Marea,Este,Valencia,España,Hostelería,Web,2025-05-27
+1260,Delicatessen Brisa (Alicante),Este,Alicante,España,Tienda gourmet,Distribuidor,2024-04-26
+1261,Taberna Brisa,Este,Zaragoza,España,Hostelería,Web,2025-01-07
+1262,Mesón Brisa (Valladolid),Centro,Valladolid,España,Hostelería,Distribuidor,2026-01-01
+1263,Despensa Brisa (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Web,2023-04-22
+1264,Pulpería Brisa,Sur,Sevilla,España,Hostelería,Comercial directo,2024-06-13
+1265,Almacenes Brisa,Galicia,Lugo,España,Distribuidor,Comercial directo,2023-06-13
+1266,Hotel Brisa,Norte,Bilbao,España,Hostelería,Distribuidor,2024-01-02
+1267,Mercado Brisa (Segovia),Centro,Segovia,España,Tienda gourmet,Comercial directo,2024-01-22
+1268,Ultramar Brisa,Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2024-04-28
+1269,Asador Brisa,Este,Alicante,España,Hostelería,Distribuidor,2023-01-27
+1270,Delicatessen Ancla,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2025-12-19
+1271,Taberna Ancla (Lisboa),Internacional,Lisboa,Portugal,Hostelería,Comercial directo,2023-10-15
+1272,Colmado Ancla (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Feria,2024-02-25
+1273,Cash Ancla,Centro,Salamanca,España,Distribuidor,Comercial directo,2022-05-27
+1274,Suministros Hosteleros Ancla,Galicia,Vigo,España,Distribuidor,Web,2024-08-05
+1275,Gastrobar Ancla,Centro,Valladolid,España,Hostelería,Distribuidor,2023-01-27
+1276,Superalimentación Ancla,Centro,Valladolid,España,Gran cuenta,Distribuidor,2022-10-23
+1277,Casa de Comidas Ancla,Este,Valencia,España,Hostelería,Web,2022-01-28
+1278,Ultramar Ancla,Centro,Cáceres,España,Tienda gourmet,Web,2026-04-26
+1279,Asador Ancla,Internacional,Oporto,Portugal,Hostelería,Web,2022-03-15
+1280,Restaurante Timón (Oviedo),Norte,Oviedo,España,Hostelería,Feria,2022-04-01
+1281,Ultramarinos Timón,Este,Barcelona,España,Tienda gourmet,Web,2025-05-26
+1282,Grupo Timón,Centro,Segovia,España,Gran cuenta,Distribuidor,2025-06-06
+1283,Cash Timón,Sur,Murcia,España,Distribuidor,Web,2023-03-21
+1284,Vinoteca Timón (Pamplona),Norte,Pamplona,España,Tienda gourmet,Distribuidor,2023-09-02
+1285,Tienda Gourmet Timón (Granada),Sur,Granada,España,Tienda gourmet,Web,2025-01-27
+1286,Charcutería Timón,Galicia,Vigo,España,Tienda gourmet,Distribuidor,2025-01-07
+1287,Importaciones Timón,Galicia,Santiago de Compostela,España,Distribuidor,Comercial directo,2022-04-01
+1288,Gourmet Selección Timón,Galicia,Vigo,España,Distribuidor,Comercial directo,2022-02-08
+1289,Cooperativa Timón,Galicia,Ourense,España,Gran cuenta,Distribuidor,2025-03-29
+1290,Restaurante Velero (Salamanca),Centro,Salamanca,España,Hostelería,Distribuidor,2024-06-16
+1291,Comercial Velero (Toledo),Centro,Toledo,España,Distribuidor,Feria,2025-02-02
+1292,Colmado Velero,Norte,San Sebastián,España,Tienda gourmet,Comercial directo,2026-06-13
+1293,Marisquería Velero,Centro,Toledo,España,Hostelería,Comercial directo,2026-02-11
+1294,Vinoteca Velero,Internacional,Londres,Reino Unido,Tienda gourmet,Feria,2026-05-17
+1295,Tienda Gourmet Velero,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Distribuidor,2024-08-08
+1296,Hotel Velero (A Coruña),Galicia,A Coruña,España,Hostelería,Comercial directo,2022-10-20
+1297,Importaciones Velero,Galicia,Ourense,España,Distribuidor,Web,2024-03-04
+1298,Bar Velero (Las Palmas de Gran Canaria),Sur,Las Palmas de Gran Canaria,España,Hostelería,Comercial directo,2024-07-24
+1299,Asador Velero,Norte,Gijón,España,Hostelería,Web,2024-11-04
+1300,Delicatessen Gaviota,Centro,Madrid,España,Tienda gourmet,Feria,2022-10-22
+1301,Ultramarinos Gaviota,Galicia,Vigo,España,Tienda gourmet,Feria,2022-02-14
+1302,Mesón Gaviota,Galicia,Pontevedra,España,Hostelería,Web,2025-03-16
+1303,Cash Gaviota,Este,Girona,España,Distribuidor,Comercial directo,2022-10-08
+1304,Pulpería Gaviota,Galicia,Pontevedra,España,Hostelería,Comercial directo,2023-11-03
+1305,Gastrobar Gaviota (Girona),Este,Girona,España,Hostelería,Distribuidor,2023-04-10
+1306,Hotel Gaviota,Galicia,Pontevedra,España,Hostelería,Web,2023-12-11
+1307,Importaciones Gaviota,Galicia,Santiago de Compostela,España,Distribuidor,Distribuidor,2022-03-21
+1308,Bar Gaviota (Vigo),Galicia,Vigo,España,Hostelería,Web,2025-09-24
+1309,Asador Gaviota,Este,Palma,España,Hostelería,Web,2026-06-22
+1310,Delicatessen Caracola (Segovia),Centro,Segovia,España,Tienda gourmet,Web,2026-03-26
+1311,Hipermercados Caracola,Sur,Sevilla,España,Gran cuenta,Comercial directo,2025-12-29
+1312,Mesón Caracola,Este,Girona,España,Hostelería,Comercial directo,2022-12-03
+1313,Despensa Caracola,Este,Palma,España,Tienda gourmet,Comercial directo,2023-12-12
+1314,Vinoteca Caracola,Norte,Gijón,España,Tienda gourmet,Feria,2024-08-08
+1315,Gastrobar Caracola (Pontevedra),Galicia,Pontevedra,España,Hostelería,Web,2025-11-18
+1316,Charcutería Caracola (Vigo),Galicia,Vigo,España,Tienda gourmet,Comercial directo,2022-10-09
+1317,Hipercentro Caracola,Norte,Santander,España,Gran cuenta,Feria,2025-11-17
+1318,Ultramar Caracola (Toledo),Centro,Toledo,España,Tienda gourmet,Distribuidor,2022-11-21
+1319,Asador Caracola,Norte,Pamplona,España,Hostelería,Web,2024-04-16
+1320,Restaurante Coral (Valencia),Este,Valencia,España,Hostelería,Comercial directo,2023-12-01
+1321,Ultramarinos Coral (Londres),Internacional,Londres,Reino Unido,Tienda gourmet,Comercial directo,2022-03-15
+1322,Colmado Coral (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Web,2025-06-14
+1323,Cash Coral (A Coruña),Galicia,A Coruña,España,Distribuidor,Web,2026-01-21
+1324,Vinoteca Coral,Centro,Cáceres,España,Tienda gourmet,Feria,2026-11-27
+1325,Gastrobar Coral (Valladolid),Centro,Valladolid,España,Hostelería,Web,2022-11-22
+1326,Charcutería Coral,Galicia,Lugo,España,Tienda gourmet,Distribuidor,2022-05-02
+1327,Mercado Coral,Internacional,Lisboa,Portugal,Tienda gourmet,Web,2022-10-07
+1328,Gourmet Selección Coral,Norte,Oviedo,España,Distribuidor,Web,2024-01-02
+1329,Asador Coral (Madrid),Centro,Madrid,España,Hostelería,Comercial directo,2025-07-21
+1330,Distribuciones Perla,Galicia,Lugo,España,Distribuidor,Feria,2026-03-03
+1331,Comercial Perla,Sur,Sevilla,España,Distribuidor,Comercial directo,2024-03-05
+1332,Mesón Perla,Internacional,Lisboa,Portugal,Hostelería,Distribuidor,2024-02-20
+1333,Despensa Perla (Madrid),Centro,Madrid,España,Tienda gourmet,Web,2024-11-09
+1334,Vinoteca Perla,Galicia,A Coruña,España,Tienda gourmet,Web,2024-11-14
+1335,Tienda Gourmet Perla,Galicia,Ourense,España,Tienda gourmet,Distribuidor,2023-03-17
+1336,Logística Alimentaria Perla,Norte,Gijón,España,Distribuidor,Distribuidor,2024-06-25
+1337,Casa de Comidas Perla (Salamanca),Centro,Salamanca,España,Hostelería,Comercial directo,2023-02-19
+1338,Ultramar Perla,Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2025-07-05
+1339,Bodega Perla (Vigo),Galicia,Vigo,España,Tienda gourmet,Feria,2026-11-13
+1340,Restaurante Alameda,Este,Palma,España,Hostelería,Distribuidor,2022-08-10
+1341,Taberna Alameda,Norte,Pamplona,España,Hostelería,Comercial directo,2025-12-17
+1342,Grupo Alameda,Internacional,Lisboa,Portugal,Gran cuenta,Web,2022-02-23
+1343,Cash Alameda,Centro,Valladolid,España,Distribuidor,Comercial directo,2025-07-10
+1344,Vinoteca Alameda (Girona),Este,Girona,España,Tienda gourmet,Feria,2023-04-30
+1345,Tienda Gourmet Alameda,Galicia,Lugo,España,Tienda gourmet,Web,2024-02-25
+1346,Charcutería Alameda,Internacional,Lisboa,Portugal,Tienda gourmet,Distribuidor,2023-05-12
+1347,Mercado Alameda,Norte,San Sebastián,España,Tienda gourmet,Web,2022-02-14
+1348,Bar Alameda,Este,Alicante,España,Hostelería,Distribuidor,2022-12-21
+1349,Bodega Alameda (Bilbao),Norte,Bilbao,España,Tienda gourmet,Web,2023-01-30
+1350,Restaurante Plaza Mayor,Este,Barcelona,España,Hostelería,Web,2026-04-27
+1351,Taberna Plaza Mayor,Galicia,Ourense,España,Hostelería,Web,2025-11-21
+1352,Alimentación Plaza Mayor,Este,Valencia,España,Distribuidor,Web,2026-08-05
+1353,Marisquería Plaza Mayor,Galicia,Ourense,España,Hostelería,Feria,2026-08-15
+1354,Mercados Plaza Mayor,Este,Valencia,España,Gran cuenta,Distribuidor,2024-01-28
+1355,Tienda Gourmet Plaza Mayor,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Distribuidor,2026-04-29
+1356,Charcutería Plaza Mayor,Internacional,París,Francia,Tienda gourmet,Comercial directo,2023-02-08
+1357,Mercado Plaza Mayor (Alicante),Este,Alicante,España,Tienda gourmet,Web,2024-10-20
+1358,Bar Plaza Mayor,Sur,Cádiz,España,Hostelería,Web,2023-02-13
+1359,Bodega Plaza Mayor,Norte,San Sebastián,España,Tienda gourmet,Comercial directo,2022-06-20
+1360,Delicatessen La Esquina,Sur,Sevilla,España,Tienda gourmet,Distribuidor,2022-04-17
+1361,Ultramarinos La Esquina,Galicia,Santiago de Compostela,España,Tienda gourmet,Feria,2025-04-06
+1362,Mesón La Esquina,Centro,Madrid,España,Hostelería,Feria,2025-12-14
+1363,Marisquería La Esquina,Sur,Málaga,España,Hostelería,Distribuidor,2026-11-05
+1364,Mercados La Esquina,Norte,Gijón,España,Gran cuenta,Web,2023-01-30
+1365,Gastrobar La Esquina,Sur,Cádiz,España,Hostelería,Web,2023-06-09
+1366,Hotel La Esquina (Vigo),Galicia,Vigo,España,Hostelería,Feria,2024-01-15
+1367,Hipercentro La Esquina,Galicia,Ourense,España,Gran cuenta,Web,2024-04-17
+1368,Ultramar La Esquina (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2026-06-24
+1369,Asador La Esquina,Galicia,Vigo,España,Hostelería,Comercial directo,2025-08-30
+1370,Restaurante El Rincón,Este,Palma,España,Hostelería,Web,2026-10-09
+1371,Taberna El Rincón,Norte,San Sebastián,España,Hostelería,Comercial directo,2022-04-08
+1372,Mesón El Rincón (París),Internacional,París,Francia,Hostelería,Web,2022-12-12
+1373,Cash El Rincón,Sur,Sevilla,España,Distribuidor,Web,2022-02-20
+1374,Pulpería El Rincón (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Web,2024-01-18
+1375,Autoservicios El Rincón,Galicia,Pontevedra,España,Gran cuenta,Comercial directo,2022-04-17
+1376,Charcutería El Rincón (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Web,2025-05-03
+1377,Casa de Comidas El Rincón (Girona),Este,Girona,España,Hostelería,Web,2023-07-13
+1378,Bar El Rincón,Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2024-03-06
+1379,Cooperativa El Rincón (Lugo),Galicia,Lugo,España,Gran cuenta,Web,2024-07-11
+1380,Delicatessen San Juan,Este,Girona,España,Tienda gourmet,Comercial directo,2022-09-30
+1381,Taberna San Juan (Madrid),Centro,Madrid,España,Hostelería,Distribuidor,2022-11-04
+1382,Colmado San Juan,Este,Palma,España,Tienda gourmet,Web,2023-12-14
+1383,Cadena San Juan,Centro,Toledo,España,Gran cuenta,Web,2022-09-28
+1384,Mercados San Juan,Galicia,Lugo,España,Gran cuenta,Comercial directo,2023-04-01
+1385,Tienda Gourmet San Juan,Sur,Cádiz,España,Tienda gourmet,Web,2025-06-19
+1386,Charcutería San Juan (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Distribuidor,2022-11-14
+1387,Mercado San Juan (Sevilla),Sur,Sevilla,España,Tienda gourmet,Feria,2025-05-23
+1388,Bar San Juan,Galicia,Santiago de Compostela,España,Hostelería,Web,2026-03-25
+1389,Asador San Juan,Internacional,París,Francia,Hostelería,Feria,2024-08-14
+1390,Supermercados Santiago,Sur,Murcia,España,Gran cuenta,Comercial directo,2026-06-07
+1391,Ultramarinos Santiago (Gijón),Norte,Gijón,España,Tienda gourmet,Feria,2025-10-16
+1392,Mesón Santiago (Lugo),Galicia,Lugo,España,Hostelería,Web,2024-01-06
+1393,Despensa Santiago,Este,Zaragoza,España,Tienda gourmet,Web,2022-05-29
+1394,Pulpería Santiago (Pontevedra),Galicia,Pontevedra,España,Hostelería,Comercial directo,2023-03-04
+1395,Tienda Gourmet Santiago (Cáceres),Centro,Cáceres,España,Tienda gourmet,Web,2024-08-18
+1396,Hotel Santiago,Norte,Gijón,España,Hostelería,Web,2026-04-15
+1397,Importaciones Santiago (Segovia),Centro,Segovia,España,Distribuidor,Web,2026-05-04
+1398,Bar Santiago (Madrid),Centro,Madrid,España,Hostelería,Feria,2022-02-05
+1399,Asador Santiago,Sur,Granada,España,Hostelería,Feria,2024-01-27
+1400,Supermercados San Marcos,Galicia,Ourense,España,Gran cuenta,Web,2023-10-24
+1401,Ultramarinos San Marcos (Zaragoza),Este,Zaragoza,España,Tienda gourmet,Comercial directo,2022-12-30
+1402,Mesón San Marcos,Este,Barcelona,España,Hostelería,Comercial directo,2022-04-17
+1403,Marisquería San Marcos,Centro,Salamanca,España,Hostelería,Distribuidor,2025-12-31
+1404,Vinoteca San Marcos (A Coruña),Galicia,A Coruña,España,Tienda gourmet,Web,2024-05-30
+1405,Almacenes San Marcos,Galicia,Ourense,España,Distribuidor,Web,2025-07-11
+1406,Charcutería San Marcos,Sur,Cádiz,España,Tienda gourmet,Distribuidor,2023-05-11
+1407,Casa de Comidas San Marcos,Norte,Bilbao,España,Hostelería,Web,2023-01-17
+1408,Gourmet Selección San Marcos,Este,Barcelona,España,Distribuidor,Comercial directo,2026-05-24
+1409,Bodega San Marcos,Este,Valencia,España,Tienda gourmet,Comercial directo,2023-12-14
+1410,Delicatessen El Carmen,Galicia,Pontevedra,España,Tienda gourmet,Web,2026-03-26
+1411,Taberna El Carmen (Barcelona),Este,Barcelona,España,Hostelería,Web,2024-04-27
+1412,Alimentación El Carmen,Internacional,Londres,Reino Unido,Distribuidor,Feria,2024-07-17
+1413,Despensa El Carmen,Galicia,Pontevedra,España,Tienda gourmet,Distribuidor,2023-08-24
+1414,Pulpería El Carmen,Galicia,Pontevedra,España,Hostelería,Web,2024-05-06
+1415,Gastrobar El Carmen,Centro,Cáceres,España,Hostelería,Web,2023-05-04
+1416,Hotel El Carmen,Este,Girona,España,Hostelería,Distribuidor,2024-05-11
+1417,Mercado El Carmen (Santiago de Compostela),Galicia,Santiago de Compostela,España,Tienda gourmet,Distribuidor,2023-06-11
+1418,Bar El Carmen,Sur,Sevilla,España,Hostelería,Comercial directo,2022-11-18
+1419,Asador El Carmen (Girona),Este,Girona,España,Hostelería,Distribuidor,2022-01-15
+1420,Supermercados La Paz,Sur,Málaga,España,Gran cuenta,Web,2022-01-12
+1421,Ultramarinos La Paz,Este,Alicante,España,Tienda gourmet,Web,2024-08-28
+1422,Colmado La Paz (Girona),Este,Girona,España,Tienda gourmet,Web,2022-09-07
+1423,Despensa La Paz,Centro,Madrid,España,Tienda gourmet,Distribuidor,2024-08-28
+1424,Vinoteca La Paz (Málaga),Sur,Málaga,España,Tienda gourmet,Feria,2026-09-04
+1425,Almacenes La Paz,Galicia,Santiago de Compostela,España,Distribuidor,Comercial directo,2023-09-13
+1426,Charcutería La Paz,Centro,Segovia,España,Tienda gourmet,Feria,2025-08-18
+1427,Mercado La Paz (Santander),Norte,Santander,España,Tienda gourmet,Feria,2022-07-09
+1428,Bar La Paz,Centro,Madrid,España,Hostelería,Distribuidor,2026-04-14
+1429,Cooperativa La Paz,Internacional,Burdeos,Francia,Gran cuenta,Web,2026-06-10
+1430,Delicatessen Los Arcos,Galicia,Ourense,España,Tienda gourmet,Comercial directo,2026-02-01
+1431,Comercial Los Arcos,Centro,Segovia,España,Distribuidor,Distribuidor,2022-05-01
+1432,Grupo Los Arcos,Internacional,Londres,Reino Unido,Gran cuenta,Web,2022-02-02
+1433,Despensa Los Arcos,Sur,Las Palmas de Gran Canaria,España,Tienda gourmet,Comercial directo,2023-08-12
+1434,Suministros Hosteleros Los Arcos,Sur,Cádiz,España,Distribuidor,Comercial directo,2025-01-02
+1435,Autoservicios Los Arcos,Sur,Murcia,España,Gran cuenta,Distribuidor,2024-07-31
+1436,Charcutería Los Arcos (Alicante),Este,Alicante,España,Tienda gourmet,Web,2024-08-13
+1437,Casa de Comidas Los Arcos (A Coruña),Galicia,A Coruña,España,Hostelería,Distribuidor,2023-04-18
+1438,Economatos Los Arcos,Centro,Cáceres,España,Gran cuenta,Web,2025-05-17
+1439,Bodega Los Arcos,Galicia,Lugo,España,Tienda gourmet,Comercial directo,2022-01-14
+1440,Delicatessen La Fuente,Este,Girona,España,Tienda gourmet,Comercial directo,2026-07-01
+1441,Ultramarinos La Fuente (Madrid),Centro,Madrid,España,Tienda gourmet,Web,2023-05-14
+1442,Mesón La Fuente,Este,Barcelona,España,Hostelería,Distribuidor,2024-01-11
+1443,Marisquería La Fuente,Internacional,Burdeos,Francia,Hostelería,Comercial directo,2022-09-14
+1444,Mercados La Fuente,Norte,Pamplona,España,Gran cuenta,Distribuidor,2023-06-22
+1445,Tienda Gourmet La Fuente,Internacional,Oporto,Portugal,Tienda gourmet,Feria,2024-02-12
+1446,Logística Alimentaria La Fuente,Centro,Salamanca,España,Distribuidor,Comercial directo,2023-10-13
+1447,Hipercentro La Fuente,Galicia,Ourense,España,Gran cuenta,Distribuidor,2022-03-24
+1448,Bar La Fuente,Este,Zaragoza,España,Hostelería,Comercial directo,2023-12-30
+1449,Bodega La Fuente,Galicia,Lugo,España,Tienda gourmet,Feria,2024-06-04
+1450,Delicatessen El Pilar,Norte,Santander,España,Tienda gourmet,Comercial directo,2024-09-16
+1451,Ultramarinos El Pilar,Sur,Murcia,España,Tienda gourmet,Comercial directo,2022-10-26
+1452,Mesón El Pilar,Galicia,Ourense,España,Hostelería,Distribuidor,2023-06-21
+1453,Marisquería El Pilar,Norte,Gijón,España,Hostelería,Comercial directo,2025-08-25
+1454,Vinoteca El Pilar,Centro,Madrid,España,Tienda gourmet,Feria,2024-05-01
+1455,Tienda Gourmet El Pilar (Oviedo),Norte,Oviedo,España,Tienda gourmet,Comercial directo,2022-09-15
+1456,Logística Alimentaria El Pilar (Alicante),Este,Alicante,España,Distribuidor,Web,2024-09-22
+1457,Importaciones El Pilar,Galicia,Santiago de Compostela,España,Distribuidor,Feria,2025-01-12
+1458,Ultramar El Pilar (Pamplona),Norte,Pamplona,España,Tienda gourmet,Feria,2026-01-02
+1459,Provisiones El Pilar,Internacional,Oporto,Portugal,Distribuidor,Distribuidor,2024-08-18
+1460,Distribuciones La Merced,Galicia,Santiago de Compostela,España,Distribuidor,Comercial directo,2025-11-20
+1461,Ultramarinos La Merced (Barcelona),Este,Barcelona,España,Tienda gourmet,Feria,2022-01-06
+1462,Colmado La Merced,Internacional,Ciudad de México,México,Tienda gourmet,Web,2025-09-13
+1463,Despensa La Merced (Salamanca),Centro,Salamanca,España,Tienda gourmet,Feria,2026-08-16
+1464,Pulpería La Merced,Centro,Madrid,España,Hostelería,Distribuidor,2026-04-07
+1465,Gastrobar La Merced (Lugo),Galicia,Lugo,España,Hostelería,Web,2025-12-23
+1466,Hotel La Merced (Vigo),Galicia,Vigo,España,Hostelería,Feria,2022-07-19
+1467,Importaciones La Merced,Galicia,Pontevedra,España,Distribuidor,Web,2026-01-11
+1468,Ultramar La Merced (Ourense),Galicia,Ourense,España,Tienda gourmet,Feria,2022-06-12
+1469,Asador La Merced (Vigo),Galicia,Vigo,España,Hostelería,Web,2023-04-15
+1470,Distribuciones Las Flores,Galicia,Ourense,España,Distribuidor,Web,2022-01-19
+1471,Taberna Las Flores,Internacional,Burdeos,Francia,Hostelería,Comercial directo,2023-12-13
+1472,Mesón Las Flores,Galicia,A Coruña,España,Hostelería,Feria,2022-11-18
+1473,Cash Las Flores,Galicia,Ourense,España,Distribuidor,Web,2024-08-27
+1474,Pulpería Las Flores,Este,Girona,España,Hostelería,Web,2023-11-30
+1475,Gastrobar Las Flores,Galicia,A Coruña,España,Hostelería,Web,2024-06-02
+1476,Hotel Las Flores (A Coruña),Galicia,A Coruña,España,Hostelería,Web,2022-08-30
+1477,Mercado Las Flores,Centro,Segovia,España,Tienda gourmet,Web,2026-06-23
+1478,Bar Las Flores,Galicia,Vigo,España,Hostelería,Distribuidor,2025-06-28
+1479,Asador Las Flores (Cáceres),Centro,Cáceres,España,Hostelería,Feria,2024-08-08
+1480,Delicatessen El Olivo,Sur,Sevilla,España,Tienda gourmet,Comercial directo,2026-02-04
+1481,Comercial El Olivo,Centro,Salamanca,España,Distribuidor,Feria,2024-10-29
+1482,Colmado El Olivo,Norte,Santander,España,Tienda gourmet,Web,2022-02-12
+1483,Despensa El Olivo (Alicante),Este,Alicante,España,Tienda gourmet,Distribuidor,2024-10-28
+1484,Pulpería El Olivo,Centro,Toledo,España,Hostelería,Distribuidor,2024-06-21
+1485,Tienda Gourmet El Olivo,Este,Valencia,España,Tienda gourmet,Distribuidor,2026-10-11
+1486,Hotel El Olivo (Ourense),Galicia,Ourense,España,Hostelería,Distribuidor,2024-06-05
+1487,Casa de Comidas El Olivo (Toledo),Centro,Toledo,España,Hostelería,Comercial directo,2024-08-21
+1488,Gourmet Selección El Olivo,Galicia,Pontevedra,España,Distribuidor,Comercial directo,2022-01-21
+1489,Asador El Olivo (Toledo),Centro,Toledo,España,Hostelería,Comercial directo,2024-02-15
+1490,Distribuciones La Encina,Galicia,Lugo,España,Distribuidor,Web,2022-08-31
+1491,Ultramarinos La Encina,Galicia,A Coruña,España,Tienda gourmet,Comercial directo,2025-07-13
+1492,Mesón La Encina,Galicia,Lugo,España,Hostelería,Distribuidor,2026-02-10
+1493,Despensa La Encina,Internacional,Oporto,Portugal,Tienda gourmet,Web,2024-09-03
+1494,Suministros Hosteleros La Encina (Lugo),Galicia,Lugo,España,Distribuidor,Distribuidor,2024-03-25
+1495,Gastrobar La Encina (Valladolid),Centro,Valladolid,España,Hostelería,Web,2026-11-15
+1496,Hotel La Encina (Salamanca),Centro,Salamanca,España,Hostelería,Feria,2023-06-30
+1497,Casa de Comidas La Encina,Sur,Sevilla,España,Hostelería,Comercial directo,2023-03-05
+1498,Gourmet Selección La Encina,Centro,Salamanca,España,Distribuidor,Distribuidor,2023-07-16
+1499,Asador La Encina,Galicia,Santiago de Compostela,España,Hostelería,Comercial directo,2023-08-30
+1500,Restaurante Los Pinos (Santiago de Compostela),Galicia,Santiago de Compostela,España,Hostelería,Distribuidor,2026-08-19
+1501,Comercial Los Pinos,Este,Palma,España,Distribuidor,Feria,2026-12-01
+1502,Colmado Los Pinos (San Sebastián),Norte,San Sebastián,España,Tienda gourmet,Feria,2026-12-06
+1503,Despensa Los Pinos (Murcia),Sur,Murcia,España,Tienda gourmet,Feria,2026-12-04
+1504,Vinoteca Los Pinos,Galicia,Ourense,España,Tienda gourmet,Feria,2026-12-03
+1505,Gastrobar Los Pinos,Galicia,A Coruña,España,Hostelería,Feria,2026-12-01
+1506,Charcutería Los Pinos (Murcia),Sur,Murcia,España,Tienda gourmet,Feria,2026-12-04
+1507,Casa de Comidas Los Pinos,Centro,Valladolid,España,Hostelería,Feria,2026-12-06
+1508,Gourmet Selección Los Pinos (Lugo),Galicia,Lugo,España,Distribuidor,Feria,2026-12-06
+1509,Asador Los Pinos,Centro,Madrid,España,Hostelería,Feria,2026-12-05
+1510,Restaurante El Roble,Galicia,Vigo,España,Hostelería,Feria,2026-12-02
+1511,Ultramarinos El Roble,Internacional,París,Francia,Tienda gourmet,Feria,2026-12-06
+1512,Mesón El Roble (Málaga),Sur,Málaga,España,Hostelería,Feria,2026-12-03
+1513,Marisquería El Roble,Galicia,Vigo,España,Hostelería,Feria,2026-12-04
+1514,Pulpería El Roble (Zaragoza),Este,Zaragoza,España,Hostelería,Feria,2026-12-02
+1515,Almacenes El Roble (Gijón),Norte,Gijón,España,Distribuidor,Feria,2026-12-02
+1516,Logística Alimentaria El Roble,Galicia,Ourense,España,Distribuidor,Feria,2026-12-03
+1517,Importaciones El Roble (Murcia),Sur,Murcia,España,Distribuidor,Feria,2026-12-03
+1518,Economatos El Roble,Galicia,A Coruña,España,Gran cuenta,Feria,2026-12-04
+1519,Provisiones El Roble,Sur,Sevilla,España,Distribuidor,Feria,2026-12-05
+1520,Distribuciones La Ermita,Este,Zaragoza,España,Distribuidor,Feria,2026-12-01
+1521,Comercial La Ermita,Galicia,Pontevedra,España,Distribuidor,Feria,2026-12-05
+1522,Mesón La Ermita (Valladolid),Centro,Valladolid,España,Hostelería,Feria,2026-12-01
+1523,Cash La Ermita,Sur,Granada,España,Distribuidor,Feria,2026-12-03
+1524,Vinoteca La Ermita (Valladolid),Centro,Valladolid,España,Tienda gourmet,Feria,2026-12-04
+1525,Tienda Gourmet La Ermita (Gijón),Norte,Gijón,España,Tienda gourmet,Feria,2026-12-05

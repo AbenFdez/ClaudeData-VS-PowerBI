@@ -22,7 +22,8 @@
    Historia que esconden los datos (lo que Claude debería descubrir en la demo)
      · Casi todos los mercados crecen en el trimestre en curso frente al
        mismo periodo del trimestre anterior...
-     · ...salvo SUR, que cae: su mayor cliente, la cadena
+     · ...salvo SUR, que va peor (cae o es la que menos crece, según las
+       fechas en que se ejecute): su mayor cliente, la cadena
        "Supermercados Hispalis" (Gran cuenta, Sevilla), dejó de comprar unas tres
        semanas antes del inicio del trimestre.
      · INTERNACIONAL es la que más crece, empujado por importadores

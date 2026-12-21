@@ -1,0 +1,65 @@
+// =============================================================================
+// Conservas Ardora · Power BI (modelo semántico "Ardora_Snowflake")
+// Medidas para el mismo panel que hizo Claude Data:
+// ingresos del trimestre en curso, hasta el último día con pedidos completados,
+// frente al mismo número de días del trimestre anterior.
+// Crea cada una con "New measure", con la tabla VENTAS_DETALLE seleccionada.
+// =============================================================================
+
+Ingresos trimestre actual =
+VAR _fin =
+    CALCULATE (
+        MAX ( VENTAS_DETALLE[FECHA_PEDIDO] ),
+        REMOVEFILTERS ( VENTAS_DETALLE ),
+        VENTAS_DETALLE[ESTADO] = "Completado"
+    )
+VAR _ini = DATE ( YEAR ( _fin ), ROUNDUP ( MONTH ( _fin ) / 3, 0 ) * 3 - 2, 1 )
+RETURN
+    CALCULATE (
+        SUM ( VENTAS_DETALLE[IMPORTE_NETO_EUR] ),
+        VENTAS_DETALLE[ESTADO] = "Completado",
+        VENTAS_DETALLE[FECHA_PEDIDO] >= _ini,
+        VENTAS_DETALLE[FECHA_PEDIDO] <= _fin
+    )
+
+Ingresos trimestre anterior =
+VAR _fin =
+    CALCULATE (
+        MAX ( VENTAS_DETALLE[FECHA_PEDIDO] ),
+        REMOVEFILTERS ( VENTAS_DETALLE ),
+        VENTAS_DETALLE[ESTADO] = "Completado"
+    )
+VAR _ini = DATE ( YEAR ( _fin ), ROUNDUP ( MONTH ( _fin ) / 3, 0 ) * 3 - 2, 1 )
+VAR _dias = DATEDIFF ( _ini, _fin, DAY )
+VAR _ini_ant = EDATE ( _ini, -3 )
+VAR _fin_ant = _ini_ant + _dias
+RETURN
+    CALCULATE (
+        SUM ( VENTAS_DETALLE[IMPORTE_NETO_EUR] ),
+        VENTAS_DETALLE[ESTADO] = "Completado",
+        VENTAS_DETALLE[FECHA_PEDIDO] >= _ini_ant,
+        VENTAS_DETALLE[FECHA_PEDIDO] <= _fin_ant
+    )
+
+Variación % =
+DIVIDE (
+    [Ingresos trimestre actual] - [Ingresos trimestre anterior],
+    [Ingresos trimestre anterior]
+)
+
+// Resultado esperado a 20 de diciembre de 2026 (sin filtros):
+//   Ingresos trimestre actual   9.040.177,26 €  (1 oct – 6 dic)
+//   Ingresos trimestre anterior 5.999.333,85 €  (1 jul – 5 sep)
+//   Variación %                 +50,7 %
+
+// -----------------------------------------------------------------------------
+// Opcional (mejoras para practicar): subtítulo que se actualiza solo
+// -----------------------------------------------------------------------------
+Datos hasta =
+VAR _fin =
+    CALCULATE (
+        MAX ( VENTAS_DETALLE[FECHA_PEDIDO] ),
+        REMOVEFILTERS ( VENTAS_DETALLE ),
+        VENTAS_DETALLE[ESTADO] = "Completado"
+    )
+RETURN "Datos hasta el " & FORMAT ( _fin, "dd/mm/yyyy" )

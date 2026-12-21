@@ -1,7 +1,8 @@
 /* =============================================================================
    Conectar Claude (Claude Data) a Snowflake · Conservas Ardora
    -----------------------------------------------------------------------------
-   Ejecútalo DESPUÉS de 01_crear_demo.sql, con "Run All".
+   Ejecútalo DESPUÉS de 01_crear_demo.sql (o de 05_preparar_carga_csv.sql
+   y la carga de los CSV), con "Run All".
 
    Crea:
      1. Un servidor MCP de Snowflake con una herramienta SQL de SOLO LECTURA
