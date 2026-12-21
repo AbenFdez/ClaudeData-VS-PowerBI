@@ -8,7 +8,7 @@ El mismo panel de ventas construido con **Claude Data** y con **Power BI**, a pa
 
 | Quieres… | Abre |
 | --- | --- |
-| Leer la comparación | [`docs/articulo-claude-data-vs-power-bi.md`](docs/articulo-claude-data-vs-power-bi.md) |
+| Leer la comparación | [El artículo en Medium](https://medium.com/@alejandra.ben78/claude-data-vs-power-bi-el-mismo-panel-dos-formas-de-construirlo-6a2f63bda70a) o su copia en [`docs/articulo-claude-data-vs-power-bi.md`](docs/articulo-claude-data-vs-power-bi.md) |
 | Construir el panel en Power BI | [`docs/guia-power-bi.md`](docs/guia-power-bi.md) |
 | Hacer la demo de Claude Data | [`docs/guion-demo.md`](docs/guion-demo.md) |
 | Usar los datos sin Snowflake | [`data/`](data) |
