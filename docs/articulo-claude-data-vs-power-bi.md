@@ -1,6 +1,6 @@
-![Imagen generada con IA Gemini.](https://cdn-images-1.medium.com/max/1600/1*5S5_Bf3CC-i3pI0WDyYOVw.jpeg)
+![Imagen generada con IA Gemini](https://cdn-images-1.medium.com/max/1600/1*5S5_Bf3CC-i3pI0WDyYOVw.jpeg)
 
-*Imagen generada con IA Gemini.*
+*Imagen generada con IA Gemini*
 
 # Claude Data vs Power BI: el mismo panel, dos formas de construirlo
 
@@ -10,9 +10,9 @@ Vengo del mundo de los datos y he trabajado con distintas herramientas de BI: fu
 
 Para salir de dudas, hice un experimento: construir el mismo panel, con los mismos datos y las mismas preguntas de negocio, en Claude Data y en el **servicio de Power BI**, la versión web de Microsoft Power BI, en un área de trabajo de Microsoft Fabric con capacidad F2.
 
-![Escanea el código para abrir el repositorio en GitHub.](https://cdn-images-1.medium.com/max/1600/1*iw0oGrvsSBAUtjm41lposw.png)
+![Escanea el código para abrir el repositorio en GitHub](https://cdn-images-1.medium.com/max/1600/1*iw0oGrvsSBAUtjm41lposw.png)
 
-*Escanea el código para abrir el repositorio en GitHub.*
+*Escanea el código para abrir el repositorio en GitHub*
 
 ## El caso: Conservas Ardora
 
@@ -606,9 +606,9 @@ Ninguna herramienta, con IA o sin ella, decide por ti qué comparación tiene se
 
 Así quedan las dos herramientas después de las pruebas:
 
-![Claude Data y el servicio de Power BI, frente a frente](../assets/frente-a-frente.png)
+![Power BI y Claude Data frente a frente](../assets/frente-a-frente.png)
 
-*Claude Data y el servicio de Power BI, frente a frente*
+*Power BI y Claude Data frente a frente*
 
 ## Cuándo usaría cada una
 
