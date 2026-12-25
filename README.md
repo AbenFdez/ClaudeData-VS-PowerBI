@@ -182,7 +182,7 @@ Para certificar una consulta, abre la de un gráfico, edítala, activa **Certifi
 
 ### 5. Limpieza
 
-Cuando termines, ejecuta [`sql/99_limpieza.sql`](sql/99_limpieza.sql). Borra la base de datos, el servidor MCP, la integración OAuth, el warehouse y el rol, y devuelve tu rol por defecto a ACCOUNTADMIN. No se puede deshacer. Quita también el conector en Claude › Ajustes › Conectores.
+Cuando termines, ejecuta [`sql/99_limpieza.sql`](sql/99_limpieza.sql). Borra el usuario de Power BI, la integración OAuth, la base de datos con el servidor MCP, el warehouse y el rol, y devuelve tu rol por defecto a ACCOUNTADMIN. No se puede deshacer. Quita también el conector de Snowflake en Claude. Si tu organización de Snowflake solo tiene esta cuenta, para cerrarla hay que pedirlo al soporte de Snowflake.
 
 ## La historia que esconden los datos
 
